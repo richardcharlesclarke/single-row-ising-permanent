@@ -1,6 +1,6 @@
 # A boundary-to-interior transition for the Ising partition polynomial
 
-Version 1.0.0 · 26 November 2026 · Statistical mechanics and computational complexity
+Version 1.0.0 · 26 November 2026 · Statistical mechanics and computational complexity · [Read the preprint on alphaXiv](https://www.alphaxiv.org/abs/2611.single-row-ising-permanent)
 
 On an open square Ising lattice, placing a uniform magnetic field along the outermost row permits an efficient exact calculation. Move the field one row inward and the same lattice can encode the permanent of any matrix. Each matrix entry appears as the weight of a single bond. All spins, including the boundary spins, are summed freely.
 

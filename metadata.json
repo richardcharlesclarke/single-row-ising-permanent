@@ -71,5 +71,7 @@
     "@type": "Review",
     "name": "Technical model review by Claude Sonnet 5.5 with source correction",
     "url": "https://github.com/richardcharlesclarke/single-row-ising-permanent/blob/v1.0.0/review/README.md"
-  }
+  },
+  "sameAs": "https://www.alphaxiv.org/abs/2611.single-row-ising-permanent",
+  "identifier": "alphaXiv:2611.single-row-ising-permanent"
 }
