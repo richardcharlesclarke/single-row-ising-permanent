@@ -1,0 +1,10 @@
+field-echo identities (T^3=-(1+h)^3 I; T-^-1 D T+^-1=(1-a^2)^-1 D^-1) over 12 h values incl. cube root of unity, i, -2, 1/2: worst relative err 3.60e-07
+Hadamard cross-ratio=-1 worst err 2.68e-04; min |entry| 0.000
+ten-step conjugation of Z_2 equals +XXX: True
+S X S^-1 = Y: True
+signed swap (00 fixed, 01<->10, 11 negated): True
+(I+iZ)(I+iX)(I+iZ)=2i*[[1,1],[1,-1]]: True
+w^{bd}=eta^b eta^d eta^-(b xor d): True
+Fourier filter exact for s=0..n: True
+h=-1 identities (even width: field absorbed by negating paired row bonds; odd: 0): all True over 17 cases
+h=0 pinned-row = half of zero-field with row-equality: True

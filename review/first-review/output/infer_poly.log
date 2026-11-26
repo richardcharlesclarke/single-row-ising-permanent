@@ -1,0 +1,6 @@
+K digits 273 den digits 95
+K integer: False
+Boolean table == K*(bc+ad) at all 16 points: True
+edge occurrences per variable: {'a': 1, 'b': 1, 'c': 1, 'd': 1}
+extra {'a': '-2', 'b': '3/5', 'c': '7/3', 'd': '-1/4'} match K(bc+ad): True
+extra {'a': '(1/2+1/3i)', 'b': '-3', 'c': '(0+1i)', 'd': '5/7'} match K(bc+ad): True

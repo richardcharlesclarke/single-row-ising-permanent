@@ -1,0 +1,13 @@
+cmd: python3 verification/check_classification.py
+Python 3.12.0
+sympy 1.13.3
+Thu Nov 26 15:43:38 GMT 2026
+Field echo, cross ratio and Hadamard scaling: symbolic identities verified.
+All ten signed three-wire Pauli conjugations verified by 8x8 matrices.
+Exceptional fugacities and boundary ghost: all monomials verified for 10 row placements on three free-boundary rectangles.
+Bounded-palette factors verified through line length six; all 512 3x3 Boolean assignments recover the direct permanent 26.
+real 1.99
+user 0.35
+sys 0.05
+exit status: 0
+Thu Nov 26 15:43:40 GMT 2026

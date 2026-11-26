@@ -1,0 +1,25 @@
+cmd: python3 contract_general.py
+Thu Nov 26 16:25:19 GMT 2026
+input (0, 0, 0, 0) raw value / first nonzero raw value ['0', '0', '0', '0']
+input (0, 0, 0, 1) raw value / first nonzero raw value ['0', '0', '0', '0']
+input (0, 0, 1, 0) raw value / first nonzero raw value ['0', '0', '0', '0']
+input (0, 0, 1, 1) raw value / first nonzero raw value ['0', '0', '0', '0']
+input (0, 1, 0, 0) raw value / first nonzero raw value ['0', '0', '0', '0']
+input (0, 1, 0, 1) raw value / first nonzero raw value ['0', '0', '0', '0']
+input (0, 1, 1, 0) raw value / first nonzero raw value ['1', '0', '0', '0']
+input (0, 1, 1, 1) raw value / first nonzero raw value ['1', '0', '0', '0']
+input (1, 0, 0, 0) raw value / first nonzero raw value ['0', '0', '0', '0']
+input (1, 0, 0, 1) raw value / first nonzero raw value ['1', '0', '0', '0']
+input (1, 0, 1, 0) raw value / first nonzero raw value ['0', '0', '0', '0']
+input (1, 0, 1, 1) raw value / first nonzero raw value ['1', '0', '0', '0']
+input (1, 1, 0, 0) raw value / first nonzero raw value ['0', '0', '0', '0']
+input (1, 1, 0, 1) raw value / first nonzero raw value ['1', '0', '0', '0']
+input (1, 1, 1, 0) raw value / first nonzero raw value ['1', '0', '0', '0']
+input (1, 1, 1, 1) raw value / first nonzero raw value ['2', '0', '0', '0']
+rectangle 25 x 41640 physical sites 1041000
+Intervals 629 unique exact physical contractions 17 max active rows 3
+Free-end supports 4096 4096 variable bonds {'x0': ('v', 1, 128), 'x1': ('v', 3, 184), 'x2': ('v', 5, 240), 'x3': ('v', 7, 296)}
+Exact absolute scalar matches 2^33137*7^5169/(3^10146*11^96*(2+sqrt(2))^12).
+All 16 exact raw values agree with that scalar times (x0*x3+x1*x2).
+exit 0
+Thu Nov 26 16:25:23 GMT 2026

@@ -1,0 +1,12 @@
+cmd: python3 verification/check_normalized.py
+Python 3.12.0
+sympy 1.13.3
+Thu Nov 26 15:43:38 GMT 2026
+All 16 points: normalized 5 x 802 free rectangle.
+Literal variable positions (zero-based row, column, H/V): {a: [(1, 56, 'V')], b: [(1, 120, 'V')], c: [(3, 184, 'V')], d: [(3, 248, 'V')]}
+Exact isolated-edge scaling to one in the 804 x 804 free square verified.
+real 2.11
+user 0.48
+sys 0.05
+exit status: 0
+Thu Nov 26 15:43:41 GMT 2026

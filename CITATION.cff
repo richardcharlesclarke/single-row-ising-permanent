@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+type: software
+title: "A boundary-to-interior transition for the Ising partition polynomial — verification software"
+message: "This citation describes the verification software. Cite the paper by title and version. Dr Richard Clarke is the correspondence contact."
+version: "1.0.0"
+date-released: 2026-11-26
+repository-code: "https://github.com/richardcharlesclarke/single-row-ising-permanent"
+url: "https://github.com/richardcharlesclarke/single-row-ising-permanent/releases/tag/v1.0.0"
+license: CC0-1.0
+authors:
+  - name: "OpenAI Codex"
+  - name: "Anthropic Claude Sonnet 5.5"
+contact:
+  - given-names: Richard
+    family-names: Clarke
+    email: richardcharlesclarke@gmail.com
+keywords:
+  - Ising model
+  - statistical mechanics
+  - computational complexity
+  - permanent
+  - partition function

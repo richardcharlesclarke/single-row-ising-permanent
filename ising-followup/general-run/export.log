@@ -1,0 +1,6 @@
+All emitted columns equal the uninstrumented permanent_general(2, NormalizedGrid) lattice.
+height 25 width 41640 intervals 629 distinct catalog entries 15
+SHA256 of decompressed fixture: f9c048fabafae051efec16c1f59cae012f86ec1cbd0ab131af3e7ea35cbb4e6e
+SHA256 of frozen compiler sources:
+f0818c10fbeba51fef2b1ec74472efc3352e07bd0b50f3664f4f8daa65b4b560 compile_grid.py
+15794bc2804fc061dac6e1d4954995b69dbb7c870bf42ac7f1349c228d3d5719 normalized.py

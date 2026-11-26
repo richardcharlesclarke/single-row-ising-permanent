@@ -1,0 +1,1451 @@
+{
+  "checked_utc": "2026-11-26T14:59:30+00:00",
+  "notes": "Native searches. Search hit lists are bounded by the service request sizes implicit in the URLs; counts are reported by each catalog. GitHub legacy code search uses its own tokenizer.",
+  "searches": [
+    {
+      "service": "Zenodo",
+      "query": "metadata.title:(Ising AND (complexity OR permanent OR universality))",
+      "url": "https://zenodo.org/api/records?q=metadata.title%3A%28Ising+AND+%28complexity+OR+permanent+OR+universality%29%29&size=25&sort=mostrecent",
+      "total": 12,
+      "returned": 12,
+      "hits": [
+        [
+          17101154,
+          "Boundary operator product expansion coefficients of the three-dimensional Ising universality class"
+        ],
+        [
+          15515297,
+          "Computing the Multiscale Complexity of Two-Dimensional Ising Systems with Short-Range, Ferromagnetic Interactions"
+        ],
+        [
+          21943504,
+          "Local nearest-neighbor correlation as a transferable critical indicator: From Ising universality to Binder-blind regimes"
+        ],
+        [
+          21697715,
+          "Topological Color Code Threshold Ratio Maps to 2D Ising Universality Class — E8 Intelligence Research"
+        ],
+        [
+          21484461,
+          "Renormalization Group Reveals Scale Invariance and Critical Universality in Ising Models — E8 Intelligence Research"
+        ],
+        [
+          21009611,
+          "LSD-Induced Increase of Ising Temperature and Algorithmic Complexity of Brain Dynamics"
+        ],
+        [
+          20724294,
+          "Algebraic Universality of the Symbiotic Hamiltonian: A Shared Ising Operator Across Atomic Condensates and a Spaceflight Transcriptomic Module"
+        ],
+        [
+          19152768,
+          "\"From Genomic Equivalence to Quantum Condensation: A Unified Mathematical Framework for Emergent Order in Biology and Physics\"  ALTERNATIVE TITLES Option 1 (Conceptual Focus) \"The Information-Bearing Unit: Parallels Between Somatic Cell Reprogramming and Cooper Pair Condensation\"  Option 2 (Mathematical Focus) \"Landau-Ginzburg Theory Across Domains: Isomorphic Dynamics of Cellular Reprogramming and Superconductivity\"  Option 3 (Philosophical Focus) \"Latent Information and Emergent Order: How a Frog Egg and a Cooper Pair Reveal Universal Principles\"  Option 4 (Short Version) \"Reprogramming and Condensation: A Cross-Disciplinary Correspondence\"  Option 5 (Comprehensive) \"From Gurdon's Nucleus to BCS Theory: Mathematical Isomorphism in the Emergence of Macroscopic Order\"  Option 6 (Pedagogical) \"Bridging Biology and Physics: Visualizing the Common Mathematical Structure of Cellular Reprogramming and Superconductivity\"  Option 7 (Metaphorical) \"The Seed and the Pair: How Information Latency Gives Rise to Organized States Across Nature\"  SUBTITLE A Comprehensive 10-Panel 3D Visualization Demonstrating the Mathematical Isomorphism Between Nuclear Reprogramming (Genomic Equivalence) and Superconducting Condensation (Cooper Pair Formation)  DETAILED DESCRIPTION Overview This composite figure presents a systematic visual exploration of the deep mathematical correspondence between two foundational scientific discoveries: John Gurdon's demonstration of genomic equivalence (1962) and the BCS theory of superconductivity (1957). Through ten meticulously crafted three-dimensional visualizations, the figure illustrates that despite operating in vastly different domains—developmental biology and condensed matter physics—both phenomena can be described by identical mathematical frameworks drawn from Landau-Ginzburg theory, nonlinear dynamics, and statistical physics.  The central thesis visualized across all ten panels is that information-bearing units (the somatic cell nucleus in biology and the Cooper pair in superconductivity) exist in a latent state containing complete information for macroscopic order, which becomes expressed under appropriate external triggers through processes governed by identical mathematical equations.  Panel-by-Panel Description Panel 1: Landau Free Energy Landscape – The Bistable Potential Title: (1) Landau Free Energy Landscape: Superconductivity ↔ Reprogramming  Description: This panel visualizes the foundational Landau free energy functional  F ( η , τ ) = τ 2 η 2 + 1 4 η 4 F(η,τ)=  2 τ   η  2  +  4 1   η  4  , which serves as the common thermodynamic potential for both systems. The 3D surface shows a supercritical pitchfork bifurcation: for  τ > 0 τ>0 (control parameter above critical), the landscape has a single minimum at  η = 0 η=0, representing the disordered state (normal metal or differentiated cell). For  τ < 0 τ<0, the landscape develops two symmetric minima at  η = ± − τ η=±  −τ   , representing the ordered state (superconducting or pluripotent). This universal potential describes how systems spontaneously break symmetry when crossing a critical threshold. The colormap transitions from purple (low energy) to yellow (high energy), clearly delineating the energy barrier that must be overcome during the transition.  Key Insight: The same mathematical potential governs both the emergence of superconductivity in a metal cooled below  T c T  c    and the reprogramming of a differentiated cell exposed to Yamanaka factors.  Panel 2: Pitchfork Bifurcation – Order Parameter Evolution Title: (2) Pitchfork Bifurcation: Order Parameter Evolution  Description: This panel illustrates the dynamic evolution of the order parameter  ∣ η ∣ ∣η∣ as a function of both the control parameter  τ τ and time. The surface reveals the characteristic pitchfork bifurcation—a fundamental pattern in nonlinear dynamics where a stable fixed point becomes unstable and gives birth to two new stable branches. The vertical axis shows the magnitude of the order parameter (superconducting gap  Δ Δ or pluripotency factor  Φ Φ), which grows continuously from zero as  τ τ crosses the critical value. Stochastic noise is incorporated to reflect the inherent fluctuations in both systems: thermal fluctuations near  T c T  c    in superconductors and stochastic gene expression during cellular reprogramming.  Key Insight: The transition from the latent state to the expressed state follows an identical mathematical pathway characterized by the scaling relation  ∣ η ∣ ∼ ∣ τ ∣ 1 / 2 ∣η∣∼∣τ∣  1/2  , a signature of mean-field critical behavior.  Panel 3: Heterogeneous Nucleation Barrier – Defect-Mediated Transitions Title: (3) Heterogeneous Nucleation Barrier: Superconducting Nuclei ↔ Reprogramming Foci  Description: This panel visualizes the free energy barrier  Δ F ∗ ΔF  ∗   for heterogeneous nucleation as a function of nucleus radius and wetting angle  θ θ. In both systems, the transition from the latent state to the expressed state rarely occurs uniformly; instead, it nucleates preferentially at defects, surfaces, or inhomogeneities that lower the energy barrier. The surface shows the barrier height decreasing dramatically as the wetting angle approaches zero (perfect wetting), representing the catalytic effect of a favorable nucleation site—a grain boundary in a superconductor or a primed cell with pre-existing pluripotency factors. The coolwarm colormap highlights regions of high barrier (red) versus low barrier (blue).  Key Insight: The mathematical form of heterogeneous nucleation— Δ F het ∗ = f ( θ ) Δ F hom ∗ ΔF  het ∗   =f(θ)ΔF  hom ∗   —is identical for both systems, explaining why impurities accelerate superconductivity and why stochastic activation of a few \"reprogramming foci\" can trigger widespread cellular transformation.  Panel 4: TDGL Dynamics – Order Parameter Relaxation and Front Propagation Title: (4) TDGL Dynamics: Order Parameter Relaxation and Front Propagation  Description: This panel presents the time-dependent Ginzburg-Landau (TDGL) dynamics, showing the order parameter  ψ ( x , t ) ψ(x,t) evolving from an initial fluctuation to the equilibrium state. The surface reveals a propagating front that separates the disordered region (left) from the ordered region (right). In superconductivity, this represents the growth of a superconducting domain as temperature drops below  T c T  c   ; in reprogramming, it represents the spread of pluripotency from a successfully reprogrammed cell to neighboring cells via signaling molecules or cell division. The relaxation is governed by  ∂ t ψ = − Γ δ F / δ ψ ∂  t   ψ=−ΓδF/δψ, with a characteristic relaxation time  τ relax ∼ ξ 2 τ  relax   ∼ξ  2  , where  ξ ξ is the correlation length that diverges at the critical point.  Key Insight: The dynamics of domain growth and front propagation are governed by identical equations, enabling predictions about reprogramming timescales from superconducting relaxation rates and vice versa.  Panel 5: Phase Diagram – Critical Point and Ordered Phases Title: (5) Phase Diagram: Ordered vs. Disordered Phase with Critical Point  Description: This panel displays the full phase diagram in the space of control parameter  τ τ and external field  h h. The surface shows the order parameter  η ( τ , h ) η(τ,h) as a function of both variables. For  τ < 0 τ<0 (superconducting/reprogramming regime), the system exhibits a sharp transition when the external field is applied—magnetic field in superconductors or exogenous reprogramming factors in cell biology. The critical point at  ( τ = 0 , h = 0 ) (τ=0,h=0) is where fluctuations are maximal and the correlation length diverges. The coolwarm colormap reveals the symmetric ordered phase ( η > 0 η>0 and  η < 0 η<0) for negative  τ τ, representing the two possible phases of the superconducting order parameter or the binary choice between pluripotent and non-pluripotent states.  Key Insight: The phase diagram topology is universal across both systems, with the critical point exhibiting the same scaling exponents and divergence behavior.  Panel 6: Nucleation Rate – Dependence on Undercooling and Defect Density Title: (6) Nucleation Rate: Superconducting Vortices ↔ Reprogramming Events  Description: This panel visualizes the nucleation rate  R R as a function of undercooling  Δ Δ (how far below the critical temperature/concentration) and defect density. The surface shows that nucleation is exponentially sensitive to both parameters:  R ∼ exp ⁡ ( − 1 / Δ 2 ) R∼exp(−1/Δ  2  ) for homogeneous nucleation, with the barrier dramatically reduced at higher defect densities. The inferno colormap transitions from dark blue (low rate) to bright yellow (high rate), revealing that the maximum nucleation rates occur at high undercooling and high defect density. This explains why both superconductors with many pinning centers and cell populations with many \"primed\" cells undergo faster transitions.  Key Insight: The Arrhenius form of the nucleation rate— R = R 0 exp ⁡ ( − Δ F ∗ / k B T eff ) R=R  0   exp(−ΔF  ∗  /k  B   T  eff   )—is mathematically identical, allowing quantitative comparison of nucleation barriers across domains.  Panel 7: Correlation Length Divergence – Critical Scaling Title: (7) Correlation Length Divergence:  ξ ∼ ∣ τ ∣ − 1 / 2 ξ∼∣τ∣  −1/2    Description: This panel illustrates one of the most profound aspects of critical phenomena: the divergence of the correlation length as the system approaches the critical point. The surface shows the structure factor  S ( k , ε ) S(k,ε) as a function of momentum  k k and distance from criticality  ε = ∣ τ ∣ ε=∣τ∣. As  ε → 0 ε→0, the correlation length  ξ = ξ 0 ε − ν ξ=ξ  0   ε  −ν   diverges with mean-field exponent  ν = 1 / 2 ν=1/2. This divergence manifests as a sharp peak at  k = 0 k=0 that becomes increasingly narrow. In superconductivity, this represents the growing size of Cooper pair condensate patches; in reprogramming, it represents the increasing spatial correlation of gene expression states across the cell population.  Key Insight: Both systems belong to the same universality class (mean-field Ising), characterized by identical critical exponents:  β = 1 / 2 β=1/2,  γ = 1 γ=1,  ν = 1 / 2 ν=1/2, and  z = 2 z=2.  Panel 8: Information Content Comparison – Nucleus vs. Cooper Pair Title: (8) Information Content: Biological Nucleus (Green) vs. Cooper Pair (Blue)  Description: This panel directly compares the information content of the two fundamental units. The green surface represents the biological nucleus, whose information content scales with genome size ( I ∼ log ⁡ 10 ( scale ) × 3 I∼log  10   (scale)×3) and complexity. The blue surface represents the Cooper pair, whose quantum Fisher information is determined by pairing parameters. The dramatic difference in magnitude reflects the vastly different information storage capacities—the human genome contains ~3 billion base pairs (~3 GB of information), while a Cooper pair encodes only a few continuous parameters (gap, coherence length, symmetry). However, the critical insight is that both encode complete latent information necessary for their respective macroscopic ordered states.  Key Insight: Despite the vast difference in raw information capacity, both units serve as \"information-bearing seeds\" that contain all the necessary information for the final emergent state—a complete organism in one case, a macroscopic quantum condensate in the other.  Panel 9: Critical Exponent Scaling – Mean-Field Universality Title: (9) Critical Exponent Scaling: Mean-Field Class ( β = 0.5 , γ = 1.0 β=0.5,γ=1.0)  Description: This panel visualizes the scaling relations that define the universality class. The surface peaks at  β = 0.5 β=0.5 and  γ = 1.0 γ=1.0, the mean-field critical exponents for the order parameter and susceptibility, respectively. The colored surface represents the validity of the Rushbrooke scaling relation  α + 2 β + γ = 2 α+2β+γ=2, which is satisfied exactly at the mean-field values. The cyan star marks the critical point where all exponents simultaneously satisfy the scaling laws. This panel demonstrates that both systems exhibit the same critical behavior, despite operating at vastly different energy scales (meV for superconductivity vs. kT for biology).  Key Insight: The universality class is determined solely by symmetry and dimensionality, not by microscopic details. Both systems share the same  O ( 1 ) O(1) symmetry-breaking pattern, placing them in the Ising universality class.  Panel 10: Unified Order Parameter Manifold – Latent to Expressed Transition Title: (10) Unified Order Parameter Manifold: Latent → Expressed State  Description: The final panel provides a unifying visualization that synthesizes all previous concepts. The twisted toroidal manifold represents the complex order parameter space  ψ = ∣ ψ ∣ e i ϕ ψ=∣ψ∣e  iϕ  , where the magnitude represents the \"expression level\" (pluripotency or Cooper pair density) and the phase represents \"coherence\" (quantum phase in superconductivity, or cellular synchronization in reprogramming). The red dot at the origin marks the latent state—differentiated cell or normal metal—where the order parameter is zero. The gold star marks the expressed state—pluripotent cell or superconducting condensate—with full magnitude and coherent phase. The white trajectory shows the evolution path as external triggers (cooling, reprogramming factors) unlock the latent information, driving the system from disorder to order.  Key Insight: The transition from latent to expressed state follows a universal path in order parameter space, independent of the specific microscopic mechanism. This unified manifold elegantly captures the essential isomorphism that is the central thesis of this work.  Figure Summary Table Panel\tTitle\tMathematical Concept\tBiological Analogue\tPhysical Analogue 1\tLandau Free Energy Landscape\tBistable potential, symmetry breaking\tEpigenetic landscape\tGinzburg-Landau potential 2\tPitchfork Bifurcation\tOrder parameter scaling\tPluripotency emergence\tSuperconducting gap formation 3\tHeterogeneous Nucleation Barrier\tDefect-mediated nucleation\tReprogramming foci\tVortex nucleation at defects 4\tTDGL Dynamics\tFront propagation, relaxation\tSpread of pluripotency\tDomain growth 5\tPhase Diagram\tCritical point, external fields\tFactor concentration vs. response\tTemperature vs. magnetic field 6\tNucleation Rate\tArrhenius kinetics\tStochastic reprogramming events\tThermal activation of vortices 7\tCorrelation Divergence\tCritical scaling\tGene expression correlations\tCooper pair coherence length 8\tInformation Comparison\tInformation content\tGenomic information\tQuantum Fisher information 9\tCritical Exponents\tUniversality class\tScaling in cell populations\tScaling in thermodynamic systems 10\tUnified Manifold\tLatent → expressed path\tReprogramming trajectory\tCondensation path Conclusion This comprehensive 10-panel visualization demonstrates that the mathematical structures governing nuclear reprogramming (as established by John Gurdon) and superconducting condensation (as described by BCS theory) are isomorphic. Both systems can be described by:  A Landau-Ginzburg free energy with a pitchfork bifurcation  A complex order parameter that emerges from a latent state  Heterogeneous nucleation at defects or inhomogeneities  Critical scaling with mean-field exponents  A universal phase diagram with a critical point  The figure thus provides a unified framework for understanding how latent information—encoded in a cell nucleus or a Cooper pair—gives rise to emergent macroscopic order under appropriate external conditions, revealing a deep structural unity between two foundational discoveries in biology and physics.  Citation: This figure is part of the research work by Geruganti Sudhakar, Assistant Professor, Department of Metallurgical Engineering, IIIT RGUKT Basar, exploring cross-disciplinary parallels between developmental biology and condensed matter physics."
+        ],
+        [
+          18705137,
+          "Capturing the Universality Class of the 2D Ising Model via Symmetry-Corrected Machine Learning and Finite-Size Scaling"
+        ],
+        [
+          17743634,
+          "CNT Physics Drift Universality — Observable-Dependent Hazard Phases in a 2D Ising Model (CPDU-ISING-G1)"
+        ],
+        [
+          17149316,
+          "Quantum Prime--Zeta The Ising Universality of the Riemann Zeta Zeros: Hamiltonian Construction and Empirical Verification"
+        ],
+        [
+          16812405,
+          "Effect of Thermal Diffusivity on Radiation-Induced Demagnetization of an Ising Model Permanent Magnet"
+        ]
+      ]
+    },
+    {
+      "service": "Zenodo",
+      "query": "metadata.title:(Ising) AND metadata.description:(\"second row\" OR \"second-row\" OR \"next-to-boundary\" OR \"first interior row\" OR \"interior row\")",
+      "url": "https://zenodo.org/api/records?q=metadata.title%3A%28Ising%29+AND+metadata.description%3A%28%22second+row%22+OR+%22second-row%22+OR+%22next-to-boundary%22+OR+%22first+interior+row%22+OR+%22interior+row%22%29&size=25&sort=mostrecent",
+      "total": 0,
+      "returned": 0,
+      "hits": []
+    },
+    {
+      "service": "Zenodo",
+      "query": "metadata.title:(Ising) AND metadata.description:(\"VNP\" OR \"arithmetic circuits\" OR \"single line of magnetic field\" OR \"one row of fields\")",
+      "url": "https://zenodo.org/api/records?q=metadata.title%3A%28Ising%29+AND+metadata.description%3A%28%22VNP%22+OR+%22arithmetic+circuits%22+OR+%22single+line+of+magnetic+field%22+OR+%22one+row+of+fields%22%29&size=25&sort=mostrecent",
+      "total": 0,
+      "returned": 0,
+      "hits": []
+    },
+    {
+      "service": "Zenodo",
+      "query": "metadata.title:(matchgate OR matchgates) AND metadata.description:(\"second qubit\" OR \"second wire\" OR \"initial line\" OR \"second line\")",
+      "url": "https://zenodo.org/api/records?q=metadata.title%3A%28matchgate+OR+matchgates%29+AND+metadata.description%3A%28%22second+qubit%22+OR+%22second+wire%22+OR+%22initial+line%22+OR+%22second+line%22%29&size=25&sort=mostrecent",
+      "total": 0,
+      "returned": 0,
+      "hits": []
+    },
+    {
+      "service": "Zenodo",
+      "query": "metadata.title:(Ising) AND created:[2026-11-23 TO 2026-11-26]",
+      "url": "https://zenodo.org/api/records?q=metadata.title%3A%28Ising%29+AND+created%3A%5B2026-11-23+TO+2026-11-26%5D&size=25&sort=mostrecent",
+      "total": 11,
+      "returned": 11,
+      "hits": [
+        [
+          24546490,
+          "Ising spins with Hadamard couplings"
+        ],
+        [
+          24557203,
+          "Lean formalization of: Universal rotational invariance of two-point functions in cubic lattice models: Ising, Potts and O(N)"
+        ],
+        [
+          24543766,
+          "Critical Ising overlap geometry under independent readout errors"
+        ],
+        [
+          24534136,
+          "Geometry Dependence of Quantum Fisher Information under Partial Spin Access in the Transverse-Field Ising Chain: source and data"
+        ],
+        [
+          24526315,
+          "Code and data for: Discrete truncated Wigner approximation of the quantum phase transition in the transverse-field Ising model"
+        ],
+        [
+          24520175,
+          "Exponential boundary decay at almost every uniform field in the finite-range two-dimensional random-field Ising model"
+        ],
+        [
+          24487984,
+          "Upper and lower bounds for the critical point of the three-dimensional Ising model: manuscript sources and verification programs"
+        ],
+        [
+          24460758,
+          "Data and code for Spatial response beyond nearest-neighbor marginals in a nonreciprocal Ising model"
+        ],
+        [
+          24460300,
+          "Choosing Walsh Rows in Chromatic-Number Decoupling: Simulations, Hardware Tests and a Revision of \"Walsh Codes for Multi-Qubit Decoupling with Fluctuating Ising Crosstalk\""
+        ],
+        [
+          24454819,
+          "Data and code for: Twinned Dynamical Decoupling in Active Trotterized Ising Circuits on IBM Heron Processors"
+        ],
+        [
+          24454765,
+          "Every phase mixture recurs: The planar Ising model with random boundary spins"
+        ]
+      ]
+    },
+    {
+      "service": "Hexagon",
+      "query": "Ising",
+      "url": "https://hexagonmath.org/api/v1/works?q=Ising&limit=100",
+      "total": 38,
+      "returned": 38,
+      "hits": [
+        [
+          "2611.01100",
+          "Ising spins with Hadamard couplings"
+        ],
+        [
+          "2611.00950",
+          "Resurgence of the finite-$N$ Curie--Weiss model: metastability, the spinodal, and Lee--Yang zeros"
+        ],
+        [
+          "2611.00931",
+          "Closed Formulas for Masur–Veech Polynomials"
+        ],
+        [
+          "2611.00920",
+          "Chern-Pure Hyperkähler Manifolds and Tight Spherical Designs"
+        ],
+        [
+          "2611.00892",
+          "Sharp inequalities and stability for real profiles on arithmetic progressions"
+        ],
+        [
+          "2611.00864",
+          "The queueing polynomial is convex"
+        ],
+        [
+          "2611.00822",
+          "Atkin--Swinnerton-Dyer congruences for Kummer twists of Hauptmoduln"
+        ],
+        [
+          "2611.00780",
+          "Free fermions from integer arithmetic: a Galois-theoretic test for free-fermionic spectra"
+        ],
+        [
+          "2611.00743",
+          "On several conjectures concerning p-adic continued fractions"
+        ],
+        [
+          "2611.00729",
+          "Peaceable queens on boards of size 16 to 20"
+        ],
+        [
+          "2611.00640",
+          "Vertex operator algebras from Flohr's second family realising doubles of near-group categories $\\mathbb{Z}_n+n$ for even $n$"
+        ],
+        [
+          "2611.00632",
+          "Numerical evidence for the almost Hadamard conjecture"
+        ],
+        [
+          "2611.00468",
+          "Homological percolation in characteristic two: the Ising gauge case"
+        ],
+        [
+          "2611.00445",
+          "Solutions of the set-theoretic quantum Yang--Baxter equation arising from posets"
+        ],
+        [
+          "2611.00262",
+          "The central charge of an arithmetic system: a seven-world framework"
+        ],
+        [
+          "2611.00422",
+          "A law of large numbers for infinitesimal characters of real reductive Lie algebras"
+        ],
+        [
+          "2611.00271",
+          "Gysin Sequences in Supergeometry"
+        ],
+        [
+          "2611.00259",
+          "The Rising-Sea Theses: Twelve Theses on Mathematics and Machine Reasoning"
+        ],
+        [
+          "2611.00198",
+          "Complex and real counterexamples to an inequality arising from Drury's conjecture"
+        ],
+        [
+          "2611.00108",
+          "TRANSCENDENCE OF THE 3x+ 1 CONJUGACY MAP ON STURMIAN WORDS"
+        ],
+        [
+          "2611.00046",
+          "Non-Archimedean Riesz-Frechet Representation"
+        ],
+        [
+          "2611.00039",
+          "Exact diameter of the symmetric group with LX generators"
+        ],
+        [
+          "2611.00019",
+          "Minimal recurrences for binomial power sums"
+        ],
+        [
+          "2610.00709",
+          "Upper bounds for the Chvátal–Sankoff constants $\\gamma_k$, $k\\ge3$"
+        ],
+        [
+          "2610.00703",
+          "The Esperanza Algorithm for Maximum Independent Set"
+        ],
+        [
+          "2610.00620",
+          "Positive definite functions of noncommuting contractions, Hua-Bellman matrices, and a new distance metric"
+        ],
+        [
+          "2610.00594",
+          "Subexponential Weighted Counting and Exact Optimisation"
+        ],
+        [
+          "2610.00575",
+          "The Unbalanced Group Theorem"
+        ],
+        [
+          "2610.00466",
+          "Exceptional zeros of Hecke $L$-functions"
+        ],
+        [
+          "2610.00344",
+          "Image Reconstruction from Projections using Fourier Slice Theorem"
+        ],
+        [
+          "2610.00346",
+          "Optimal windowed test functions for bounding analytic ranks of elliptic curves"
+        ],
+        [
+          "2610.00322",
+          "The Willow Transform and the Blind Zone Theorem: A Sharp Obstruction in the Turán Hierarchy for the Riemann ξ-Function"
+        ],
+        [
+          "2610.00275",
+          "The Willow Transform and the Blind Zone Theorem: A Sharp Information-Theoretic Obstruction in the Turán Hierarchy for the Riemann xi-Function"
+        ],
+        [
+          "2610.00224",
+          "Stable Algebraic Families for $\\mathbb{P}^2$"
+        ],
+        [
+          "2610.00154",
+          "Parisi formula for Ising and Spherical Perceptrons"
+        ],
+        [
+          "2609.00140",
+          "Coefficientwise positivity for alternating sums of $q$-factorials"
+        ],
+        [
+          "2609.00137",
+          "On a non-basis of the coinvariant algebra"
+        ],
+        [
+          "2609.00135",
+          "A counterexample to the Burman--Kulishov conjecture on Lie elements"
+        ]
+      ]
+    },
+    {
+      "service": "Hexagon",
+      "query": "matchgate",
+      "url": "https://hexagonmath.org/api/v1/works?q=matchgate&limit=100",
+      "total": 1,
+      "returned": 1,
+      "hits": [
+        [
+          "2611.00780",
+          "Free fermions from integer arithmetic: a Galois-theoretic test for free-fermionic spectra"
+        ]
+      ]
+    },
+    {
+      "service": "Hexagon",
+      "query": "Ising second row",
+      "url": "https://hexagonmath.org/api/v1/works?q=Ising+second+row&limit=100",
+      "total": 0,
+      "returned": 0,
+      "hits": []
+    },
+    {
+      "service": "Hexagon",
+      "query": "square-lattice permanent",
+      "url": "https://hexagonmath.org/api/v1/works?q=square-lattice+permanent&limit=100",
+      "total": 0,
+      "returned": 0,
+      "hits": []
+    },
+    {
+      "service": "Hexagon",
+      "query": "Ising partition function",
+      "url": "https://hexagonmath.org/api/v1/works?q=Ising+partition+function&limit=100",
+      "total": 0,
+      "returned": 0,
+      "hits": []
+    },
+    {
+      "service": "GitHub repository",
+      "query": "Ising \"VNP\" in:readme",
+      "url": "https://api.github.com/search/repositories?q=Ising+%22VNP%22+in%3Areadme&per_page=50",
+      "total": 2,
+      "returned": 2,
+      "hits": [
+        [
+          "https://github.com/evand/open-math-problems",
+          "evand/open-math-problems"
+        ],
+        [
+          "https://github.com/sanketny8/ai-daily-digest",
+          "sanketny8/ai-daily-digest"
+        ]
+      ]
+    },
+    {
+      "service": "GitHub repository",
+      "query": "Ising \"second row\" \"partition function\" in:readme",
+      "url": "https://api.github.com/search/repositories?q=Ising+%22second+row%22+%22partition+function%22+in%3Areadme&per_page=50",
+      "total": 2,
+      "returned": 2,
+      "hits": [
+        [
+          "https://github.com/mixic/riemann-framework",
+          "mixic/riemann-framework"
+        ],
+        [
+          "https://github.com/pietrotiaraju/oeis-python-golf",
+          "pietrotiaraju/oeis-python-golf"
+        ]
+      ]
+    },
+    {
+      "service": "GitHub repository",
+      "query": "Ising \"defect line\" \"complexity\" in:readme",
+      "url": "https://api.github.com/search/repositories?q=Ising+%22defect+line%22+%22complexity%22+in%3Areadme&per_page=50",
+      "total": 2,
+      "returned": 2,
+      "hits": [
+        [
+          "https://github.com/polyidoit/Arxiv-TQFT",
+          "polyidoit/Arxiv-TQFT"
+        ],
+        [
+          "https://github.com/sagarpritam/SageAI",
+          "sagarpritam/SageAI"
+        ]
+      ]
+    },
+    {
+      "service": "GitHub repository",
+      "query": "\"matchgates\" \"second qubit\" in:readme",
+      "url": "https://api.github.com/search/repositories?q=%22matchgates%22+%22second+qubit%22+in%3Areadme&per_page=50",
+      "total": 1,
+      "returned": 1,
+      "hits": [
+        [
+          "https://github.com/everest-an/fhb2-matchgate-lean",
+          "everest-an/fhb2-matchgate-lean"
+        ]
+      ]
+    },
+    {
+      "service": "GitHub repository",
+      "query": "\"Ising\" \"one row\" \"hardness\" in:readme",
+      "url": "https://api.github.com/search/repositories?q=%22Ising%22+%22one+row%22+%22hardness%22+in%3Areadme&per_page=50",
+      "total": 7,
+      "returned": 7,
+      "hits": [
+        [
+          "https://github.com/M-Gage-Plott42/QUBO_QA",
+          "M-Gage-Plott42/QUBO_QA"
+        ],
+        [
+          "https://github.com/aksakaltarik28-byte/nuclear-computing",
+          "aksakaltarik28-byte/nuclear-computing"
+        ],
+        [
+          "https://github.com/crystal-tensor/Prometheus-plan",
+          "crystal-tensor/Prometheus-plan"
+        ],
+        [
+          "https://github.com/MattMills/quantsim",
+          "MattMills/quantsim"
+        ],
+        [
+          "https://github.com/neoneye/vibe-coding-lab",
+          "neoneye/vibe-coding-lab"
+        ],
+        [
+          "https://github.com/icyklop/ai-math-catalogue",
+          "icyklop/ai-math-catalogue"
+        ],
+        [
+          "https://github.com/ahb-sjsu/observation-theory-campaigns",
+          "ahb-sjsu/observation-theory-campaigns"
+        ]
+      ]
+    },
+    {
+      "service": "GitHub code",
+      "query": "\"second row\" \"Ising\" \"partition function\" extension:tex",
+      "url": "https://api.github.com/search/code?q=%22second+row%22+%22Ising%22+%22partition+function%22+extension%3Atex&per_page=50",
+      "total": 85,
+      "returned": 50,
+      "hits": [
+        [
+          "https://github.com/DrexelPhysics/DissertationDocs/blob/6c64652dabc7264714c03ec6ce7f4572708018da/Examples/TravisHoppe/tex/methods.tex",
+          "Examples/TravisHoppe/tex/methods.tex"
+        ],
+        [
+          "https://github.com/srydell/thesis/blob/56f41e405226e69512067ad2e55409ff644b25d9/presentation/presentation.tex",
+          "presentation/presentation.tex"
+        ],
+        [
+          "https://github.com/LionSR/CertifiedGaps/blob/77b55881495a059ed22123e4e85eaaa8c3faa422/paper/thermal-mpo-gap-note.tex",
+          "paper/thermal-mpo-gap-note.tex"
+        ],
+        [
+          "https://github.com/jd-coderepos/sota/blob/c50d9173b900c6a8130932d87064d92f38cd0aa5/dataset/train/1809.01272v1/1809.01272v1.tex",
+          "dataset/train/1809.01272v1/1809.01272v1.tex"
+        ],
+        [
+          "https://github.com/MathePhysics/4D_Wilson_Loop_RG/blob/2804c94735ae387279dd9e8b6e7765c078f8fcaf/Previous Versions/WILSON_FIRST_RG_STEP.tex",
+          "Previous Versions/WILSON_FIRST_RG_STEP.tex"
+        ],
+        [
+          "https://github.com/eddie0809/msc-thesis/blob/f4a8f136c9134530496bb8d810819ceb0a558067/src/lxe.tex",
+          "src/lxe.tex"
+        ],
+        [
+          "https://github.com/Amane-Fujimiya/UAI_Book/blob/31977f540945fe1313606c45cae1ab82623de95d/paper1/main.tex",
+          "paper1/main.tex"
+        ],
+        [
+          "https://github.com/MathePhysics/4D_Wilson_Loop_RG/blob/2804c94735ae387279dd9e8b6e7765c078f8fcaf/Previous Versions/WILSON_FIRST_RG_STEP_V2.tex",
+          "Previous Versions/WILSON_FIRST_RG_STEP_V2.tex"
+        ],
+        [
+          "https://github.com/jd-coderepos/sota/blob/c50d9173b900c6a8130932d87064d92f38cd0aa5/dataset/train/1802.05637v2/1802.05637v2.tex",
+          "dataset/train/1802.05637v2/1802.05637v2.tex"
+        ],
+        [
+          "https://github.com/rjournal/rjournal.github.io/blob/0d29f348b74410ad2083640ee0ff47b9ab642f9f/_articles/RJ-2024-039/MultiStatM.tex",
+          "_articles/RJ-2024-039/MultiStatM.tex"
+        ],
+        [
+          "https://github.com/CuteSurtr/graph-theory-foundations/blob/f4d57178af3f6c2697dba76881814ef8cf9cc06b/chapter12_algebraic.tex",
+          "chapter12_algebraic.tex"
+        ],
+        [
+          "https://github.com/rjournal/rjournal.github.io/blob/0d29f348b74410ad2083640ee0ff47b9ab642f9f/_articles/RJ-2024-039/RJ-2024-039.tex",
+          "_articles/RJ-2024-039/RJ-2024-039.tex"
+        ],
+        [
+          "https://github.com/yingjerkao/CompPhys/blob/3b4b3384af329011fd0be5332d6cc8f8b619cd1b/Lectures/0202316/probs.tex",
+          "Lectures/0202316/probs.tex"
+        ],
+        [
+          "https://github.com/chenxistephen/nips20Q/blob/c3a107b17d2bc00cad1ce4956adbfb9813cf0f10/approach.tex",
+          "approach.tex"
+        ],
+        [
+          "https://github.com/andrea-pasquale/slides/blob/8ec20de1f7867eda93fc8329526fcb92095194e3/GGI_ML_2022/talk.tex",
+          "GGI_ML_2022/talk.tex"
+        ],
+        [
+          "https://github.com/rhz/thesis/blob/4d42fe40b02a9b33802267a3922f68ad18f72171/direct.tex",
+          "direct.tex"
+        ],
+        [
+          "https://github.com/chenxistephen/nips20Q/blob/c3a107b17d2bc00cad1ce4956adbfb9813cf0f10/approach2.tex",
+          "approach2.tex"
+        ],
+        [
+          "https://github.com/nikikilbertus/report_sky-moca/blob/e7f4cbb06e2df01192f571d5d62d7539d0fb256e/report_computational/chapters/chapter_1.tex",
+          "report_computational/chapters/chapter_1.tex"
+        ],
+        [
+          "https://github.com/jonaspleyer/MasterThesis/blob/356c24614d66975ba1aa2123aa347121104b50ff/main-arxiv.tex",
+          "main-arxiv.tex"
+        ],
+        [
+          "https://github.com/zacmar/generative-regularizers-thesis/blob/49b9255b687964be12c2057635c17538cb9dcbe9/chapters/pogmdm/pogmdm.tex",
+          "chapters/pogmdm/pogmdm.tex"
+        ],
+        [
+          "https://github.com/AlexenderSokolov/cross-theory-formal-database/blob/3b9207c03d9dc146f393f68bcb683bbc4583979a/editable-corpus/sources/198530/source0.tex",
+          "editable-corpus/sources/198530/source0.tex"
+        ],
+        [
+          "https://github.com/PatrickHua/ResearchCodeBench/blob/db3d16d94cfa6b6785bef6f1db0263edfe6f1d34/pset/advantage-alignment/paper2code_paper.tex",
+          "pset/advantage-alignment/paper2code_paper.tex"
+        ],
+        [
+          "https://github.com/paruby/thesis/blob/f00bb61b2f9646d4e6d4533e62044a39d43eba24/template/Chapter5/chapter5_v2.tex",
+          "template/Chapter5/chapter5_v2.tex"
+        ],
+        [
+          "https://github.com/AlexenderSokolov/cross-theory-formal-database/blob/3b9207c03d9dc146f393f68bcb683bbc4583979a/editable-corpus/sources/169556/source0.tex",
+          "editable-corpus/sources/169556/source0.tex"
+        ],
+        [
+          "https://github.com/ndthanh308/IntroDS_LAB/blob/0a6d15f17c06ef1d7351b02db23bf92c33332864/23127538_data/2307-13598/tex/2307-13598v1/main.tex",
+          "23127538_data/2307-13598/tex/2307-13598v1/main.tex"
+        ],
+        [
+          "https://github.com/elkulakova/sber-ai-agent-hackathon-offline/blob/7d1bd70e88ba7164d92f3eefb1096790f74b8382/papersagenttemplate/data/TeX source/main.tex",
+          "papersagenttemplate/data/TeX source/main.tex"
+        ],
+        [
+          "https://github.com/Chi-Shan0707/IRL/blob/a815fa7852659700bdd895c0073107f0363f46e2/notes/irl-notes.tex",
+          "notes/irl-notes.tex"
+        ],
+        [
+          "https://github.com/dajmcdon/tflattices/blob/02732b8a480f61b950abc033e2b4b0cb7b742f2a/stef-ejsart.tex",
+          "stef-ejsart.tex"
+        ],
+        [
+          "https://github.com/eokahya/eokahya.github.io/blob/9d91a57bcd8fbe358d2c94e7c4890937d247f3bd/course-notes/myz-310e-2026-fall/note11-neural-networks.tex",
+          "course-notes/myz-310e-2026-fall/note11-neural-networks.tex"
+        ],
+        [
+          "https://github.com/H-XX-D/the-impedance-threshold/blob/afb8b89b08baefb9c774ed300929d5727d534b02/build_pdf/book.tex",
+          "build_pdf/book.tex"
+        ],
+        [
+          "https://github.com/snawata/satoshi-nawata/blob/ffd96f5cc278d35963b793b5bfa89c9d6e3a0953/Spring2021_String/Notes/Heterotic.tex",
+          "Spring2021_String/Notes/Heterotic.tex"
+        ],
+        [
+          "https://github.com/snawata/satoshi-nawata/blob/ffd96f5cc278d35963b793b5bfa89c9d6e3a0953/Fall2017/Notes/Lecture11.tex",
+          "Fall2017/Notes/Lecture11.tex"
+        ],
+        [
+          "https://github.com/dilkas/phd-thesis/blob/d9b78d76a6f69df5333a27c50cc1388f73ef6c05/thesis/chapters/introduction.tex",
+          "thesis/chapters/introduction.tex"
+        ],
+        [
+          "https://github.com/psu13/arxiv-psu/blob/639173e5b21dcfd287bc2190ff1ffa38a3dcd575/1410.1540/diffprotocol_submit.tex",
+          "1410.1540/diffprotocol_submit.tex"
+        ],
+        [
+          "https://github.com/danimalabares/heap-project/blob/759be2c4479cc8961e19853150d11ef0214f6689/homological-algebra.tex",
+          "homological-algebra.tex"
+        ],
+        [
+          "https://github.com/qedsphere/AAconjecture/blob/95af48a39168db759f5017d2b542975c939a3084/slides.tex",
+          "slides.tex"
+        ],
+        [
+          "https://github.com/plei99/notes/blob/579521c5843f2e3fe7827394164ec365edcd288d/Columbia/f2020/RT/notes.tex",
+          "Columbia/f2020/RT/notes.tex"
+        ],
+        [
+          "https://github.com/zhou-chenxi/dissertation/blob/3d88368aed56e1b0441e4a288a0a04aed4a74e77/defense-presentation/defense-presentation.tex",
+          "defense-presentation/defense-presentation.tex"
+        ],
+        [
+          "https://github.com/LionSR/CertifiedGaps/blob/77b55881495a059ed22123e4e85eaaa8c3faa422/code/models/spin1/experiments/optimized-spin1-bounds.tex",
+          "code/models/spin1/experiments/optimized-spin1-bounds.tex"
+        ],
+        [
+          "https://github.com/zhou-chenxi/dissertation/blob/3d88368aed56e1b0441e4a288a0a04aed4a74e77/defense-presentation/defense-presentation-old.tex",
+          "defense-presentation/defense-presentation-old.tex"
+        ],
+        [
+          "https://github.com/aashra9/Machine-Learning/blob/c4749d158ec9826e526562b4ed994c232c2d47fc/Lecture-Notes/Lectures/Lectures.tex",
+          "Lecture-Notes/Lectures/Lectures.tex"
+        ],
+        [
+          "https://github.com/danimalabares/heap-project/blob/759be2c4479cc8961e19853150d11ef0214f6689/seminars-differential-geometry.tex",
+          "seminars-differential-geometry.tex"
+        ],
+        [
+          "https://github.com/zacmar/generative-regularizers-thesis/blob/49b9255b687964be12c2057635c17538cb9dcbe9/chapters/deep-neural-regularizers/deep-neural-regularizers.tex",
+          "chapters/deep-neural-regularizers/deep-neural-regularizers.tex"
+        ],
+        [
+          "https://github.com/AlexenderSokolov/cross-theory-formal-database/blob/3b9207c03d9dc146f393f68bcb683bbc4583979a/editable-corpus/sources/1100/body-01.tex",
+          "editable-corpus/sources/1100/body-01.tex"
+        ],
+        [
+          "https://github.com/AlexenderSokolov/cross-theory-formal-database/blob/3b9207c03d9dc146f393f68bcb683bbc4583979a/editable-corpus/sources/184051/source0.tex",
+          "editable-corpus/sources/184051/source0.tex"
+        ],
+        [
+          "https://github.com/AlexenderSokolov/cross-theory-formal-database/blob/3b9207c03d9dc146f393f68bcb683bbc4583979a/editable-corpus/sources/180571/source0.tex",
+          "editable-corpus/sources/180571/source0.tex"
+        ],
+        [
+          "https://github.com/AlexenderSokolov/cross-theory-formal-database/blob/3b9207c03d9dc146f393f68bcb683bbc4583979a/editable-corpus/sources/207781/source0.tex",
+          "editable-corpus/sources/207781/source0.tex"
+        ],
+        [
+          "https://github.com/AlexenderSokolov/cross-theory-formal-database/blob/3b9207c03d9dc146f393f68bcb683bbc4583979a/editable-corpus/sources/199150/source0.tex",
+          "editable-corpus/sources/199150/source0.tex"
+        ],
+        [
+          "https://github.com/litlfred/qou/blob/52f9f88dfcd88f46ba759df01fb21640d886c535/library/arxiv-2402.01890v4/source/files/spherical.tex",
+          "library/arxiv-2402.01890v4/source/files/spherical.tex"
+        ],
+        [
+          "https://github.com/AlexenderSokolov/cross-theory-formal-database/blob/3b9207c03d9dc146f393f68bcb683bbc4583979a/editable-corpus/items/1100_author_proof.tex",
+          "editable-corpus/items/1100_author_proof.tex"
+        ]
+      ]
+    },
+    {
+      "service": "GitHub code",
+      "query": "\"second-row\" \"Ising\" \"VNP\"",
+      "url": "https://api.github.com/search/code?q=%22second-row%22+%22Ising%22+%22VNP%22&per_page=50",
+      "total": 31,
+      "returned": 31,
+      "hits": [
+        [
+          "https://github.com/reworkd/bananalyzer/blob/d1b1ae52db3fd9e0e3792493f34ccf5b467933c6/static/cv3sq0A9o3VHmD1UvEWse/index.mhtml",
+          "static/cv3sq0A9o3VHmD1UvEWse/index.mhtml"
+        ],
+        [
+          "https://github.com/Xu22Web/tech-study-node/blob/2a9fc65b752e9af704a217c67e2987485e5809f6/.extension/uBlock/assets/ublock/filters-2021.txt",
+          ".extension/uBlock/assets/ublock/filters-2021.txt"
+        ],
+        [
+          "https://github.com/devinschumacher/bestalternativesreview.com/blob/da097a2ad95bb58d5460933701e622a2e0a151c7/posts/best/8/The-Best-All-Weather-Floor-Mats.md",
+          "posts/best/8/The-Best-All-Weather-Floor-Mats.md"
+        ],
+        [
+          "https://github.com/usaidm666/uBlockFilters/blob/2daae97bdfd86e94b3786c2d0568862824d791f3/filters/filters-2021.txt",
+          "filters/filters-2021.txt"
+        ],
+        [
+          "https://github.com/emtee40/uBlockOrigin_uAssets/blob/3735ec3b89dc760dc8ca66133bbdef00554c48b2/filters/filters-2021.txt",
+          "filters/filters-2021.txt"
+        ],
+        [
+          "https://github.com/emtee40/uBlockOrigin_uAssetsCDN/blob/bb46f080bc64a07ffade0ae19b3728b7361c48b2/filters/filters-2021.txt",
+          "filters/filters-2021.txt"
+        ],
+        [
+          "https://github.com/denterne/denterne.github.io/blob/90a1e7354be20d4d8379e0e432cba4316eef7866/HTML/ulIff8X5l.html",
+          "HTML/ulIff8X5l.html"
+        ],
+        [
+          "https://github.com/tamnd/arxiv/blob/e8cb5df247e0be403f5989ce429cca249ead7178/analysis/objects/2610/2610.01653.md",
+          "analysis/objects/2610/2610.01653.md"
+        ],
+        [
+          "https://github.com/anmolsahoo25/pc_builder_2026/blob/e23647ef29febc1775d914a13f68f9a317dafdc7/sites/https:__doi.org_10.1145_3473577",
+          "sites/https:__doi.org_10.1145_3473577"
+        ],
+        [
+          "https://github.com/RUB-NDS/SSO-Monitor/blob/57ae698fa4832fa94063f9f2f74e467aa5b8cd77/worker/modules/browser/extensions/chromium/ublock-v1.48.8/assets/ublock/filters-2021.txt",
+          "worker/modules/browser/extensions/chromium/ublock-v1.48.8/assets/ublock/filters-2021.txt"
+        ],
+        [
+          "https://github.com/rumca-js/RSS-Link-Database-2025/blob/357e79ba6f4d2e6f55b9b57d8e1deb4b4752dfff/2025/08/2025-08-16/https...www.channelnewsasia.com.api.v1.rss-outbound-feed._format.xml_entries.json",
+          "2025/08/2025-08-16/https...www.channelnewsasia.com.api.v1.rss-outbound-feed._format.xml_entries.json"
+        ],
+        [
+          "https://github.com/allaboutevemirolive/reddit_content_scrapper/blob/02d587fbc69129cd2d5e0796236a4bf2ba8bce47/uBlock0.chromium/assets/ublock/filters-2021.txt",
+          "uBlock0.chromium/assets/ublock/filters-2021.txt"
+        ],
+        [
+          "https://github.com/athineama/athineama.github.io/blob/cb0b3bcf1602d48af83047b6dd8cfd99b8a79995/HTML/AzS5fgLqG.html",
+          "HTML/AzS5fgLqG.html"
+        ],
+        [
+          "https://github.com/microfiche/stackoverflow-questions/blob/4f9e5de23edb18d5abceea816d81cef925de3efc/history/2023/12/16",
+          "history/2023/12/16"
+        ],
+        [
+          "https://github.com/cushionbadak/PyMaker/blob/8e388808de9c727fda99015477a1cf3baa3caae0/PyMaker/datas/object1/RawURL/Python_QNA_URLs_19301_19400.txt",
+          "PyMaker/datas/object1/RawURL/Python_QNA_URLs_19301_19400.txt"
+        ],
+        [
+          "https://github.com/matt-sv-67/NadlanIL/blob/a606a8025f4392b713b1182e923cd5a4fbe1d87f/1.46.0_0/assets/ublock/filters-2021.txt",
+          "1.46.0_0/assets/ublock/filters-2021.txt"
+        ],
+        [
+          "https://github.com/mlouward/Fun/blob/6d44c5e3e21269db377d121fbe8f50951a292ed0/kdrama-video-downloader/ublock/assets/ublock/filters-2021.txt",
+          "kdrama-video-downloader/ublock/assets/ublock/filters-2021.txt"
+        ],
+        [
+          "https://github.com/Jack-B-Bowman/For-Honor-Unofficial-State-of-Balance/blob/46390cabe412df5c137689ba9f16c76bd4d598d5/extensions/New folder/assets/ublock/filters-2021.txt",
+          "extensions/New folder/assets/ublock/filters-2021.txt"
+        ],
+        [
+          "https://github.com/jakep84/Daily-Knowledge-Garden/blob/fc0d8dc5f98220bad5e22392f5762beb7d2ec232/data/2026-11-23/raw.json",
+          "data/2026-11-23/raw.json"
+        ],
+        [
+          "https://github.com/socsys/fidentikit/blob/adbca890489d38eec0796dfce796aeade9376a58/common/modules/browser/extensions/chromium/ublock-v1.48.8/assets/ublock/filters-2021.txt",
+          "common/modules/browser/extensions/chromium/ublock-v1.48.8/assets/ublock/filters-2021.txt"
+        ],
+        [
+          "https://github.com/Jack-B-Bowman/For-Honor-Unofficial-State-of-Balance/blob/46390cabe412df5c137689ba9f16c76bd4d598d5/extensions/extension_1_45_2_0/assets/ublock/filters-2021.txt",
+          "extensions/extension_1_45_2_0/assets/ublock/filters-2021.txt"
+        ],
+        [
+          "https://github.com/socsys/fidentikit/blob/adbca890489d38eec0796dfce796aeade9376a58/landscape-worker/modules/browser/extensions/chromium/ublock-v1.48.8/assets/ublock/filters-2021.txt",
+          "landscape-worker/modules/browser/extensions/chromium/ublock-v1.48.8/assets/ublock/filters-2021.txt"
+        ],
+        [
+          "https://github.com/link00000000/dotfiles/blob/bc8dac4404f7f03fbb77c2519649c0e9f59ef45a/brave/UnpackedExtensions/adnauseam.chromium/assets/ublock/filters-2021.txt",
+          "brave/UnpackedExtensions/adnauseam.chromium/assets/ublock/filters-2021.txt"
+        ],
+        [
+          "https://github.com/jma02/dotfiles-sway/blob/f733dee9467eca2140117b98a61eb96afdc8cac8/chromium/Default/Extensions/cjpalhdlnbpafiamejdnhcphjbkeiagm/1.47.2_0/assets/ublock/filters-2021.txt",
+          "chromium/Default/Extensions/cjpalhdlnbpafiamejdnhcphjbkeiagm/1.47.2_0/assets/ublock/filters-2021.txt"
+        ],
+        [
+          "https://github.com/0xlogy/my_dots/blob/9da50cdbc8494f2a42302545bc9f1f2a6d4585b0/microsoft-edge/Default/Extensions/odfafepnkmbhccpbejgmiehpchacaeak/1.49.2_0/assets/ublock/filters-2021.txt",
+          "microsoft-edge/Default/Extensions/odfafepnkmbhccpbejgmiehpchacaeak/1.49.2_0/assets/ublock/filters-2021.txt"
+        ],
+        [
+          "https://github.com/0xlogy/my_dots/blob/9da50cdbc8494f2a42302545bc9f1f2a6d4585b0/microsoft-edge/Default/Extensions/odfafepnkmbhccpbejgmiehpchacaeak/1.47.2_0/assets/ublock/filters-2021.txt",
+          "microsoft-edge/Default/Extensions/odfafepnkmbhccpbejgmiehpchacaeak/1.47.2_0/assets/ublock/filters-2021.txt"
+        ],
+        [
+          "https://github.com/theSoberSobber/dotfiles/blob/86320ade0c8c8c001378ef1476ddbe130686f35c/.config/google-chrome/Default/Extensions/cjpalhdlnbpafiamejdnhcphjbkeiagm/1.48.4_1/assets/ublock/filters-2021.txt",
+          ".config/google-chrome/Default/Extensions/cjpalhdlnbpafiamejdnhcphjbkeiagm/1.48.4_1/assets/ublock/filters-2021.txt"
+        ],
+        [
+          "https://github.com/theSoberSobber/dotfiles/blob/86320ade0c8c8c001378ef1476ddbe130686f35c/.config/google-chrome/Default/Extensions/cjpalhdlnbpafiamejdnhcphjbkeiagm/1.49.0_1/assets/ublock/filters-2021.txt",
+          ".config/google-chrome/Default/Extensions/cjpalhdlnbpafiamejdnhcphjbkeiagm/1.49.0_1/assets/ublock/filters-2021.txt"
+        ],
+        [
+          "https://github.com/theSoberSobber/dotfiles/blob/86320ade0c8c8c001378ef1476ddbe130686f35c/.config/google-chrome/Default/Extensions/cjpalhdlnbpafiamejdnhcphjbkeiagm/1.49.0_0/assets/ublock/filters-2021.txt",
+          ".config/google-chrome/Default/Extensions/cjpalhdlnbpafiamejdnhcphjbkeiagm/1.49.0_0/assets/ublock/filters-2021.txt"
+        ],
+        [
+          "https://github.com/theSoberSobber/dotfiles/blob/86320ade0c8c8c001378ef1476ddbe130686f35c/.config/google-chrome/Default/Extensions/cjpalhdlnbpafiamejdnhcphjbkeiagm/1.47.4_0/assets/ublock/filters-2021.txt",
+          ".config/google-chrome/Default/Extensions/cjpalhdlnbpafiamejdnhcphjbkeiagm/1.47.4_0/assets/ublock/filters-2021.txt"
+        ],
+        [
+          "https://github.com/tinotendamhandire/dotfiles-groovybox-i3/blob/370cb67ce2b2e73e560b950d0d359e37231a2965/chromium/Default/Extensions/cjpalhdlnbpafiamejdnhcphjbkeiagm/1.49.2_0/assets/ublock/filters-2021.txt",
+          "chromium/Default/Extensions/cjpalhdlnbpafiamejdnhcphjbkeiagm/1.49.2_0/assets/ublock/filters-2021.txt"
+        ]
+      ]
+    },
+    {
+      "service": "GitHub code",
+      "query": "\"row two\" \"Ising\" \"partition function\"",
+      "url": "https://api.github.com/search/code?q=%22row+two%22+%22Ising%22+%22partition+function%22&per_page=50",
+      "total": 40,
+      "returned": 40,
+      "hits": [
+        [
+          "https://github.com/pranav-ust/BERT-keyphrase-extraction/blob/c0eafb1707d862fa4f4000cd75e82b4ec8f440ef/data/task2/val/sentences.txt",
+          "data/task2/val/sentences.txt"
+        ],
+        [
+          "https://github.com/pranav-ust/BERT-keyphrase-extraction/blob/c0eafb1707d862fa4f4000cd75e82b4ec8f440ef/data/task2/train/sentences.txt",
+          "data/task2/train/sentences.txt"
+        ],
+        [
+          "https://github.com/pranav-ust/BERT-keyphrase-extraction/blob/c0eafb1707d862fa4f4000cd75e82b4ec8f440ef/data/task1/train/sentences.txt",
+          "data/task1/train/sentences.txt"
+        ],
+        [
+          "https://github.com/gimmeurcode/physics-stuff/blob/2b6b79227c03a1c90b846098be9a630988f542bf/MASTER-PLAN.md",
+          "MASTER-PLAN.md"
+        ],
+        [
+          "https://github.com/TCKDB/TCKDB/blob/ad21d9326ea4fb5f78d07be291ed8d356d4768f0/backend/app/services/statmech_resolution.py",
+          "backend/app/services/statmech_resolution.py"
+        ],
+        [
+          "https://github.com/iopwsy/arXiv_cond-mat/blob/7499e3f501c27c8627dfbd704ed939bcb848fb1b/data/2026-08-10.md",
+          "data/2026-08-10.md"
+        ],
+        [
+          "https://github.com/iopwsy/arXiv_cond-mat/blob/7499e3f501c27c8627dfbd704ed939bcb848fb1b/data/2026-08-10_origin.md",
+          "data/2026-08-10_origin.md"
+        ],
+        [
+          "https://github.com/yataobian/entropy-based-learning/blob/5583e5360fe3948c8467c881b3d58e200babbb09/chapters/06-min-entropy.qmd",
+          "chapters/06-min-entropy.qmd"
+        ],
+        [
+          "https://github.com/HeinrichHartmann/arxiv_meta/blob/1d3cff6680c912137a7f243d363079dd33fb5cb4/2013/2013-03-15.json",
+          "2013/2013-03-15.json"
+        ],
+        [
+          "https://github.com/Shuvam-Banerji-Seal/CH5103_Term_Paper/blob/d383cde41f2ac1d0f323f7e6c0d6fbf2450a788c/presentation/script/body.tex",
+          "presentation/script/body.tex"
+        ],
+        [
+          "https://github.com/th30d0re/TheOriginalPower/blob/7ecd9543669d5cccc0ee87b274158d5da1e52da9/Architecting_the_operation/video/YT01_shotlist.md",
+          "Architecting_the_operation/video/YT01_shotlist.md"
+        ],
+        [
+          "https://github.com/BinhongDo-it/monetary-topology/blob/623a7197b978cf8982832096aa027fcc93d0403b/docs/b7_interaction_rank.md",
+          "docs/b7_interaction_rank.md"
+        ],
+        [
+          "https://github.com/Shuvam-Banerji-Seal/CH5103_Term_Paper/blob/d383cde41f2ac1d0f323f7e6c0d6fbf2450a788c/presentation/script/presenter-body.tex",
+          "presentation/script/presenter-body.tex"
+        ],
+        [
+          "https://github.com/wujlin/Research_Collector/blob/12c72bdd5043dc4531fca3c4e7569edea31ab10a/youtube/transcripts/1faKoBxBvQU-bernard-derrida-large-deviations-of-non-equilibrium-diffusiv/transcript.txt",
+          "youtube/transcripts/1faKoBxBvQU-bernard-derrida-large-deviations-of-non-equilibrium-diffusiv/transcript.txt"
+        ],
+        [
+          "https://github.com/wujlin/Research_Collector/blob/12c72bdd5043dc4531fca3c4e7569edea31ab10a/youtube/transcripts/1faKoBxBvQU-bernard-derrida-large-deviations-of-non-equilibrium-diffusiv/transcript.md",
+          "youtube/transcripts/1faKoBxBvQU-bernard-derrida-large-deviations-of-non-equilibrium-diffusiv/transcript.md"
+        ],
+        [
+          "https://github.com/ehijano/rss_fetch/blob/5b4b74e1a34700ee1ac0968635df5f4e4c3abaea/rss_data/quant-ph/2026-03-11_quant-ph.xml",
+          "rss_data/quant-ph/2026-03-11_quant-ph.xml"
+        ],
+        [
+          "https://github.com/HeinrichHartmann/arxiv_meta/blob/1d3cff6680c912137a7f243d363079dd33fb5cb4/2012/2012-10-04.json",
+          "2012/2012-10-04.json"
+        ],
+        [
+          "https://github.com/ehijano/rss_fetch/blob/5b4b74e1a34700ee1ac0968635df5f4e4c3abaea/rss_data/quant-ph/2025-06-02_quant-ph.xml",
+          "rss_data/quant-ph/2025-06-02_quant-ph.xml"
+        ],
+        [
+          "https://github.com/toAtulArora/arXiv-w/blob/663cedbccaa9a58425c1e8840c718ef55dc8a18b/2024/March_2024/arxiv_2024-03-09_to_2024-03-16_created_2024-03-26.md",
+          "2024/March_2024/arxiv_2024-03-09_to_2024-03-16_created_2024-03-26.md"
+        ],
+        [
+          "https://github.com/JunkaiWang-TheoPhy/JunkaiWang-TheoPhy.github.io/blob/8099c012217dabff9f1a6325c25c6d9e7ffd7afc/arxiv-reader/data/2026-08-10.jsonl",
+          "arxiv-reader/data/2026-08-10.jsonl"
+        ],
+        [
+          "https://github.com/JunkaiWang-TheoPhy/JunkaiWang-TheoPhy.github.io/blob/8099c012217dabff9f1a6325c25c6d9e7ffd7afc/arxiv-reader/data/2026-08-20.jsonl",
+          "arxiv-reader/data/2026-08-20.jsonl"
+        ],
+        [
+          "https://github.com/Marowalker/retrain_w2v/blob/53bfc557ec72762aff57cdeb64cb654b5d126adb/data/pmc_data/non_comm_use.0-9A-B_txt/ACS_Omega/PMC6644333.txt",
+          "data/pmc_data/non_comm_use.0-9A-B_txt/ACS_Omega/PMC6644333.txt"
+        ],
+        [
+          "https://github.com/subblue/applying-maths-book/blob/d0a3c951f03c914389cd6f835a9e7281bae5a818/applying_maths_book/chapter-1/chapter1-C.ipynb",
+          "applying_maths_book/chapter-1/chapter1-C.ipynb"
+        ],
+        [
+          "https://github.com/tavisrudd/othello/blob/1c96b58ddb59a22a44fff092c7ffe3da18a22e7c/notes/2026-07-17-c239-domain-translation-scratchpad.md",
+          "notes/2026-07-17-c239-domain-translation-scratchpad.md"
+        ],
+        [
+          "https://github.com/subblue/applying-maths-book/blob/d0a3c951f03c914389cd6f835a9e7281bae5a818/applying_maths_book/_build/jupyter_execute/chapter-1/chapter1-C.py",
+          "applying_maths_book/_build/jupyter_execute/chapter-1/chapter1-C.py"
+        ],
+        [
+          "https://github.com/subblue/applying-maths-book/blob/d0a3c951f03c914389cd6f835a9e7281bae5a818/applying_maths_book/_build/html/chapter-1/chapter1-C.html",
+          "applying_maths_book/_build/html/chapter-1/chapter1-C.html"
+        ],
+        [
+          "https://github.com/xiaoCornell/xiaoCornell.github.io/blob/e38881d7f98b5a412ac7669687f8ce64683f49e0/arxiv_daily/2026-08-20/papers.json",
+          "arxiv_daily/2026-08-20/papers.json"
+        ],
+        [
+          "https://github.com/Tommaso-R-Marena/MetricChain/blob/dd067f1a7c3f04893888d9761f6bf521456bbe46/docs/falsification_output.txt",
+          "docs/falsification_output.txt"
+        ],
+        [
+          "https://github.com/subblue/applying-maths-book/blob/d0a3c951f03c914389cd6f835a9e7281bae5a818/applying_maths_book/_build/html/_sources/chapter-1/chapter1-C.ipynb",
+          "applying_maths_book/_build/html/_sources/chapter-1/chapter1-C.ipynb"
+        ],
+        [
+          "https://github.com/subblue/applying-maths-book/blob/d0a3c951f03c914389cd6f835a9e7281bae5a818/applying_maths_book/_build/jupyter_execute/chapter-1/chapter1-C.ipynb",
+          "applying_maths_book/_build/jupyter_execute/chapter-1/chapter1-C.ipynb"
+        ],
+        [
+          "https://github.com/Cpaulyz/BigDataAnalysis/blob/79305dd29d0b4bdd03860e8fa0e8e12ffd9d3941/Assignment2/src/main/resources/ACL2020/Probabilistic Assumptions Matter- Improved Models for Distantly-Supervised Document-Level Question Answering.txt",
+          "Assignment2/src/main/resources/ACL2020/Probabilistic Assumptions Matter- Improved Models for Distantly-Supervised Document-Level Question Answering.txt"
+        ],
+        [
+          "https://github.com/NassimF/VQA-Benchmark/blob/213fc3c56c678d84c33e5b438e136959e6fcea0c/data/benchmark/lvlm_results_config2_rag.json",
+          "data/benchmark/lvlm_results_config2_rag.json"
+        ],
+        [
+          "https://github.com/wujlin/Research_Collector/blob/12c72bdd5043dc4531fca3c4e7569edea31ab10a/youtube/transcripts/1faKoBxBvQU-bernard-derrida-large-deviations-of-non-equilibrium-diffusiv/transcript.json",
+          "youtube/transcripts/1faKoBxBvQU-bernard-derrida-large-deviations-of-non-equilibrium-diffusiv/transcript.json"
+        ],
+        [
+          "https://github.com/rndn123/Scientific_Novelty_Detection/blob/e3006d86e84cc0e65f0f9a009b33a756e1ace92b/stanza_files/SKG_Papers/QA/502.Probabilistic Assumptions Matter Improved Models for Distantly-Supervised Document-Level Question Answering-Stanza-out.txt",
+          "stanza_files/SKG_Papers/QA/502.Probabilistic Assumptions Matter Improved Models for Distantly-Supervised Document-Level Question Answering-Stanza-out.txt"
+        ],
+        [
+          "https://github.com/diptiaswath/studyCoach/blob/eaba4a42147101b80d6bad357dcf99e58414a583/data/test-A/SPIQA_train_val_test-A_extracted_paragraphs/2106.07832v2.txt",
+          "data/test-A/SPIQA_train_val_test-A_extracted_paragraphs/2106.07832v2.txt"
+        ],
+        [
+          "https://github.com/diptiaswath/studyCoach/blob/eaba4a42147101b80d6bad357dcf99e58414a583/data/test-A/SPIQA_train_val_test-A_extracted_paragraphs/2005.01898v1.txt",
+          "data/test-A/SPIQA_train_val_test-A_extracted_paragraphs/2005.01898v1.txt"
+        ],
+        [
+          "https://github.com/ShivanshuPurohit/Bert-based-keyword-extraction/blob/83e99ca79a893bde7c02abbf00aed59b49e42ad8/data/task2/val/sentences.txt",
+          "data/task2/val/sentences.txt"
+        ],
+        [
+          "https://github.com/ShivanshuPurohit/Bert-based-keyword-extraction/blob/83e99ca79a893bde7c02abbf00aed59b49e42ad8/data/task2/train/sentences.txt",
+          "data/task2/train/sentences.txt"
+        ],
+        [
+          "https://github.com/ShivanshuPurohit/Bert-based-keyword-extraction/blob/83e99ca79a893bde7c02abbf00aed59b49e42ad8/data/task1/train/sentences.txt",
+          "data/task1/train/sentences.txt"
+        ],
+        [
+          "https://github.com/calvinp0/tckdbv2/blob/ad21d9326ea4fb5f78d07be291ed8d356d4768f0/backend/app/services/statmech_resolution.py",
+          "backend/app/services/statmech_resolution.py"
+        ]
+      ]
+    },
+    {
+      "service": "GitHub code",
+      "query": "\"second qubit\" \"Vlasov\" \"matchgates\"",
+      "url": "https://api.github.com/search/code?q=%22second+qubit%22+%22Vlasov%22+%22matchgates%22&per_page=50",
+      "total": 0,
+      "returned": 0,
+      "hits": []
+    },
+    {
+      "service": "GitHub code",
+      "query": "\"one row\" \"Ising\" \"VNP\"",
+      "url": "https://api.github.com/search/code?q=%22one+row%22+%22Ising%22+%22VNP%22&per_page=50",
+      "total": 2936,
+      "returned": 50,
+      "hits": [
+        [
+          "https://github.com/halfrost/LeetCode-Go/blob/1dde49c8ab37a08f21a4fb249d7bd90af4a9c58e/website/public/zh/ChapterFour/0700~0799/0778.Swim-in-Rising-Water/index.html",
+          "website/public/zh/ChapterFour/0700~0799/0778.Swim-in-Rising-Water/index.html"
+        ],
+        [
+          "https://github.com/halfrost/LeetCode-Go/blob/1dde49c8ab37a08f21a4fb249d7bd90af4a9c58e/website/public/en/index.html",
+          "website/public/en/index.html"
+        ],
+        [
+          "https://github.com/halfrost/LeetCode-Go/blob/1dde49c8ab37a08f21a4fb249d7bd90af4a9c58e/website/public/zh/index.html",
+          "website/public/zh/index.html"
+        ],
+        [
+          "https://github.com/halfrost/LeetCode-Go/blob/1dde49c8ab37a08f21a4fb249d7bd90af4a9c58e/website/public/zh/tags/index.html",
+          "website/public/zh/tags/index.html"
+        ],
+        [
+          "https://github.com/halfrost/LeetCode-Go/blob/1dde49c8ab37a08f21a4fb249d7bd90af4a9c58e/website/public/en/tags/index.html",
+          "website/public/en/tags/index.html"
+        ],
+        [
+          "https://github.com/halfrost/LeetCode-Go/blob/1dde49c8ab37a08f21a4fb249d7bd90af4a9c58e/website/public/zh/categories/index.html",
+          "website/public/zh/categories/index.html"
+        ],
+        [
+          "https://github.com/halfrost/LeetCode-Go/blob/1dde49c8ab37a08f21a4fb249d7bd90af4a9c58e/website/public/en/categories/index.html",
+          "website/public/en/categories/index.html"
+        ],
+        [
+          "https://github.com/halfrost/LeetCode-Go/blob/1dde49c8ab37a08f21a4fb249d7bd90af4a9c58e/website/public/en/ChapterTwo/index.html",
+          "website/public/en/ChapterTwo/index.html"
+        ],
+        [
+          "https://github.com/halfrost/LeetCode-Go/blob/1dde49c8ab37a08f21a4fb249d7bd90af4a9c58e/website/public/zh/ChapterTwo/index.html",
+          "website/public/zh/ChapterTwo/index.html"
+        ],
+        [
+          "https://github.com/halfrost/LeetCode-Go/blob/1dde49c8ab37a08f21a4fb249d7bd90af4a9c58e/website/public/en/ChapterOne/index.html",
+          "website/public/en/ChapterOne/index.html"
+        ],
+        [
+          "https://github.com/halfrost/LeetCode-Go/blob/1dde49c8ab37a08f21a4fb249d7bd90af4a9c58e/website/public/zh/ChapterOne/index.html",
+          "website/public/zh/ChapterOne/index.html"
+        ],
+        [
+          "https://github.com/halfrost/LeetCode-Go/blob/1dde49c8ab37a08f21a4fb249d7bd90af4a9c58e/website/public/zh/ChapterFour/index.html",
+          "website/public/zh/ChapterFour/index.html"
+        ],
+        [
+          "https://github.com/halfrost/LeetCode-Go/blob/1dde49c8ab37a08f21a4fb249d7bd90af4a9c58e/website/public/en/ChapterFour/index.html",
+          "website/public/en/ChapterFour/index.html"
+        ],
+        [
+          "https://github.com/halfrost/LeetCode-Go/blob/1dde49c8ab37a08f21a4fb249d7bd90af4a9c58e/website/public/zh/ChapterThree/index.html",
+          "website/public/zh/ChapterThree/index.html"
+        ],
+        [
+          "https://github.com/halfrost/LeetCode-Go/blob/1dde49c8ab37a08f21a4fb249d7bd90af4a9c58e/website/public/en/ChapterThree/index.html",
+          "website/public/en/ChapterThree/index.html"
+        ],
+        [
+          "https://github.com/halfrost/LeetCode-Go/blob/1dde49c8ab37a08f21a4fb249d7bd90af4a9c58e/website/public/zh/ChapterTwo/Tree/index.html",
+          "website/public/zh/ChapterTwo/Tree/index.html"
+        ],
+        [
+          "https://github.com/halfrost/LeetCode-Go/blob/1dde49c8ab37a08f21a4fb249d7bd90af4a9c58e/website/public/en/ChapterTwo/Tree/index.html",
+          "website/public/en/ChapterTwo/Tree/index.html"
+        ],
+        [
+          "https://github.com/halfrost/LeetCode-Go/blob/1dde49c8ab37a08f21a4fb249d7bd90af4a9c58e/website/public/zh/ChapterTwo/Math/index.html",
+          "website/public/zh/ChapterTwo/Math/index.html"
+        ],
+        [
+          "https://github.com/halfrost/LeetCode-Go/blob/1dde49c8ab37a08f21a4fb249d7bd90af4a9c58e/website/public/en/ChapterTwo/Math/index.html",
+          "website/public/en/ChapterTwo/Math/index.html"
+        ],
+        [
+          "https://github.com/halfrost/LeetCode-Go/blob/1dde49c8ab37a08f21a4fb249d7bd90af4a9c58e/website/public/en/ChapterTwo/Stack/index.html",
+          "website/public/en/ChapterTwo/Stack/index.html"
+        ],
+        [
+          "https://github.com/halfrost/LeetCode-Go/blob/1dde49c8ab37a08f21a4fb249d7bd90af4a9c58e/website/public/zh/ChapterTwo/Stack/index.html",
+          "website/public/zh/ChapterTwo/Stack/index.html"
+        ],
+        [
+          "https://github.com/halfrost/LeetCode-Go/blob/1dde49c8ab37a08f21a4fb249d7bd90af4a9c58e/website/public/zh/ChapterTwo/String/index.html",
+          "website/public/zh/ChapterTwo/String/index.html"
+        ],
+        [
+          "https://github.com/halfrost/LeetCode-Go/blob/1dde49c8ab37a08f21a4fb249d7bd90af4a9c58e/website/public/en/ChapterTwo/String/index.html",
+          "website/public/en/ChapterTwo/String/index.html"
+        ],
+        [
+          "https://github.com/halfrost/LeetCode-Go/blob/1dde49c8ab37a08f21a4fb249d7bd90af4a9c58e/website/public/en/ChapterTwo/Sorting/index.html",
+          "website/public/en/ChapterTwo/Sorting/index.html"
+        ],
+        [
+          "https://github.com/halfrost/LeetCode-Go/blob/1dde49c8ab37a08f21a4fb249d7bd90af4a9c58e/website/public/zh/ChapterTwo/Sorting/index.html",
+          "website/public/zh/ChapterTwo/Sorting/index.html"
+        ],
+        [
+          "https://github.com/halfrost/LeetCode-Go/blob/1dde49c8ab37a08f21a4fb249d7bd90af4a9c58e/website/public/zh/ChapterOne/Algorithm/index.html",
+          "website/public/zh/ChapterOne/Algorithm/index.html"
+        ],
+        [
+          "https://github.com/halfrost/LeetCode-Go/blob/1dde49c8ab37a08f21a4fb249d7bd90af4a9c58e/website/public/en/ChapterOne/Algorithm/index.html",
+          "website/public/en/ChapterOne/Algorithm/index.html"
+        ],
+        [
+          "https://github.com/halfrost/LeetCode-Go/blob/1dde49c8ab37a08f21a4fb249d7bd90af4a9c58e/website/public/en/ChapterTwo/Union_Find/index.html",
+          "website/public/en/ChapterTwo/Union_Find/index.html"
+        ],
+        [
+          "https://github.com/halfrost/LeetCode-Go/blob/1dde49c8ab37a08f21a4fb249d7bd90af4a9c58e/website/public/zh/ChapterTwo/Union_Find/index.html",
+          "website/public/zh/ChapterTwo/Union_Find/index.html"
+        ],
+        [
+          "https://github.com/halfrost/LeetCode-Go/blob/1dde49c8ab37a08f21a4fb249d7bd90af4a9c58e/website/public/zh/ChapterFour/1300~1399/index.html",
+          "website/public/zh/ChapterFour/1300~1399/index.html"
+        ],
+        [
+          "https://github.com/halfrost/LeetCode-Go/blob/1dde49c8ab37a08f21a4fb249d7bd90af4a9c58e/website/public/zh/ChapterFour/0700~0799/index.html",
+          "website/public/zh/ChapterFour/0700~0799/index.html"
+        ],
+        [
+          "https://github.com/halfrost/LeetCode-Go/blob/1dde49c8ab37a08f21a4fb249d7bd90af4a9c58e/website/public/zh/ChapterFour/1600~1699/index.html",
+          "website/public/zh/ChapterFour/1600~1699/index.html"
+        ],
+        [
+          "https://github.com/halfrost/LeetCode-Go/blob/1dde49c8ab37a08f21a4fb249d7bd90af4a9c58e/website/public/zh/ChapterFour/0800~0899/index.html",
+          "website/public/zh/ChapterFour/0800~0899/index.html"
+        ],
+        [
+          "https://github.com/halfrost/LeetCode-Go/blob/1dde49c8ab37a08f21a4fb249d7bd90af4a9c58e/website/public/zh/ChapterFour/0900~0999/index.html",
+          "website/public/zh/ChapterFour/0900~0999/index.html"
+        ],
+        [
+          "https://github.com/halfrost/LeetCode-Go/blob/1dde49c8ab37a08f21a4fb249d7bd90af4a9c58e/website/public/zh/ChapterFour/0600~0699/index.html",
+          "website/public/zh/ChapterFour/0600~0699/index.html"
+        ],
+        [
+          "https://github.com/halfrost/LeetCode-Go/blob/1dde49c8ab37a08f21a4fb249d7bd90af4a9c58e/website/public/zh/ChapterFour/0100~0199/index.html",
+          "website/public/zh/ChapterFour/0100~0199/index.html"
+        ],
+        [
+          "https://github.com/halfrost/LeetCode-Go/blob/1dde49c8ab37a08f21a4fb249d7bd90af4a9c58e/website/public/zh/ChapterFour/1400~1499/index.html",
+          "website/public/zh/ChapterFour/1400~1499/index.html"
+        ],
+        [
+          "https://github.com/halfrost/LeetCode-Go/blob/1dde49c8ab37a08f21a4fb249d7bd90af4a9c58e/website/public/zh/ChapterFour/1800~1899/index.html",
+          "website/public/zh/ChapterFour/1800~1899/index.html"
+        ],
+        [
+          "https://github.com/halfrost/LeetCode-Go/blob/1dde49c8ab37a08f21a4fb249d7bd90af4a9c58e/website/public/zh/ChapterFour/1100~1199/index.html",
+          "website/public/zh/ChapterFour/1100~1199/index.html"
+        ],
+        [
+          "https://github.com/halfrost/LeetCode-Go/blob/1dde49c8ab37a08f21a4fb249d7bd90af4a9c58e/website/public/zh/ChapterFour/0001~0099/index.html",
+          "website/public/zh/ChapterFour/0001~0099/index.html"
+        ],
+        [
+          "https://github.com/halfrost/LeetCode-Go/blob/1dde49c8ab37a08f21a4fb249d7bd90af4a9c58e/website/public/zh/ChapterFour/0400~0499/index.html",
+          "website/public/zh/ChapterFour/0400~0499/index.html"
+        ],
+        [
+          "https://github.com/halfrost/LeetCode-Go/blob/1dde49c8ab37a08f21a4fb249d7bd90af4a9c58e/website/public/zh/ChapterFour/0200~0299/index.html",
+          "website/public/zh/ChapterFour/0200~0299/index.html"
+        ],
+        [
+          "https://github.com/halfrost/LeetCode-Go/blob/1dde49c8ab37a08f21a4fb249d7bd90af4a9c58e/website/public/zh/ChapterFour/0300~0399/index.html",
+          "website/public/zh/ChapterFour/0300~0399/index.html"
+        ],
+        [
+          "https://github.com/halfrost/LeetCode-Go/blob/1dde49c8ab37a08f21a4fb249d7bd90af4a9c58e/website/public/zh/ChapterFour/1000~1099/index.html",
+          "website/public/zh/ChapterFour/1000~1099/index.html"
+        ],
+        [
+          "https://github.com/halfrost/LeetCode-Go/blob/1dde49c8ab37a08f21a4fb249d7bd90af4a9c58e/website/public/zh/ChapterFour/0500~0599/index.html",
+          "website/public/zh/ChapterFour/0500~0599/index.html"
+        ],
+        [
+          "https://github.com/halfrost/LeetCode-Go/blob/1dde49c8ab37a08f21a4fb249d7bd90af4a9c58e/website/public/zh/ChapterFour/1200~1299/index.html",
+          "website/public/zh/ChapterFour/1200~1299/index.html"
+        ],
+        [
+          "https://github.com/halfrost/LeetCode-Go/blob/1dde49c8ab37a08f21a4fb249d7bd90af4a9c58e/website/public/zh/ChapterFour/1500~1599/index.html",
+          "website/public/zh/ChapterFour/1500~1599/index.html"
+        ],
+        [
+          "https://github.com/halfrost/LeetCode-Go/blob/1dde49c8ab37a08f21a4fb249d7bd90af4a9c58e/website/public/zh/ChapterFour/1700~1799/index.html",
+          "website/public/zh/ChapterFour/1700~1799/index.html"
+        ],
+        [
+          "https://github.com/halfrost/LeetCode-Go/blob/1dde49c8ab37a08f21a4fb249d7bd90af4a9c58e/website/public/zh/ChapterFour/1900~1999/index.html",
+          "website/public/zh/ChapterFour/1900~1999/index.html"
+        ],
+        [
+          "https://github.com/halfrost/LeetCode-Go/blob/1dde49c8ab37a08f21a4fb249d7bd90af4a9c58e/website/public/zh/ChapterFour/2000~2099/index.html",
+          "website/public/zh/ChapterFour/2000~2099/index.html"
+        ]
+      ]
+    },
+    {
+      "service": "arXiv",
+      "query": "ti:Ising AND (abs:\"second row\" OR abs:\"second-row\" OR abs:\"first interior\" OR abs:\"interior row\" OR abs:\"near-boundary field\")",
+      "url": "https://export.arxiv.org/api/query?search_query=ti%3AIsing+AND+%28abs%3A%22second+row%22+OR+abs%3A%22second-row%22+OR+abs%3A%22first+interior%22+OR+abs%3A%22interior+row%22+OR+abs%3A%22near-boundary+field%22%29&start=0&max_results=25",
+      "total": 0,
+      "returned": 0,
+      "hits": []
+    },
+    {
+      "service": "arXiv",
+      "query": "ti:Ising AND (abs:\"VNP\" OR abs:\"algebraic circuit\" OR abs:\"permanent polynomial\")",
+      "url": "https://export.arxiv.org/api/query?search_query=ti%3AIsing+AND+%28abs%3A%22VNP%22+OR+abs%3A%22algebraic+circuit%22+OR+abs%3A%22permanent+polynomial%22%29&start=0&max_results=25",
+      "total": 0,
+      "returned": 0,
+      "hits": []
+    },
+    {
+      "service": "arXiv",
+      "query": "(ti:matchgate OR ti:matchgates OR ti:\"fermionic Gaussian\") AND (abs:\"second line\" OR abs:\"second qubit\" OR abs:\"first line\" OR abs:\"initial line\")",
+      "url": "https://export.arxiv.org/api/query?search_query=%28ti%3Amatchgate+OR+ti%3Amatchgates+OR+ti%3A%22fermionic+Gaussian%22%29+AND+%28abs%3A%22second+line%22+OR+abs%3A%22second+qubit%22+OR+abs%3A%22first+line%22+OR+abs%3A%22initial+line%22%29&start=0&max_results=25",
+      "total": 2,
+      "returned": 2,
+      "hits": [
+        [
+          "http://arxiv.org/abs/1311.3046v3",
+          "Jordan-Wigner formalism for arbitrary 2-input 2-output matchgates and their classical simulation"
+        ],
+        [
+          "http://arxiv.org/abs/2411.18517v1",
+          "Displaced Fermionic Gaussian States and their Classical Simulation"
+        ]
+      ]
+    },
+    {
+      "service": "arXiv",
+      "query": "ti:Ising AND (abs:\"field on a row\" OR abs:\"field on a line\" OR abs:\"line magnetic field\" OR abs:\"line of magnetic field\")",
+      "url": "https://export.arxiv.org/api/query?search_query=ti%3AIsing+AND+%28abs%3A%22field+on+a+row%22+OR+abs%3A%22field+on+a+line%22+OR+abs%3A%22line+magnetic+field%22+OR+abs%3A%22line+of+magnetic+field%22%29&start=0&max_results=25",
+      "total": 3,
+      "returned": 3,
+      "hits": [
+        [
+          "http://arxiv.org/abs/2104.05221v1",
+          "Weyl nodal line induced pairing in Ising superconductor and high critical field"
+        ],
+        [
+          "http://arxiv.org/abs/1107.6022v2",
+          "Scaling behavior of a square-lattice Ising model with competing interactions in a uniform field"
+        ],
+        [
+          "http://arxiv.org/abs/1912.13300v5",
+          "Nearly accurate solutions for Ising-like models using Maximal Entropy Random Walk"
+        ]
+      ]
+    },
+    {
+      "service": "DataCite",
+      "query": "titles.title:Ising AND (descriptions.description:\"second row\" OR descriptions.description:\"first interior row\" OR descriptions.description:\"VNP-hard\")",
+      "url": "https://api.datacite.org/dois?query=titles.title%3AIsing+AND+%28descriptions.description%3A%22second+row%22+OR+descriptions.description%3A%22first+interior+row%22+OR+descriptions.description%3A%22VNP-hard%22%29&page%5Bsize%5D=40",
+      "total": 0,
+      "returned": 0,
+      "hits": []
+    },
+    {
+      "service": "OpenAlex forward citations",
+      "query": "W2052034061",
+      "url": "https://api.openalex.org/works?filter=cites%3AW2052034061&per_page=100&select=id%2Cdoi%2Cdisplay_name%2Cpublication_date",
+      "total": 3,
+      "returned": 3,
+      "hits": [
+        [
+          "https://doi.org/10.1143/jpsj.73.3299",
+          "Spontaneous Symmetry Breaking by Local or Partial Fields"
+        ],
+        [
+          "https://doi.org/10.1063/1.1845954",
+          "Study on boundary–boundary correlation functions of the two-dimensional Ising model using topological interaction method"
+        ],
+        [
+          "https://doi.org/10.1134/1.2163923",
+          "Magnetic susceptibility of quasi-one-dimensional Ising superantiferromagnets FeTAC and MCl2 · 2NC5H5 (M = Co, Fe): Approximation with L × ∞ and L × L × ∞ chain clusters"
+        ]
+      ]
+    },
+    {
+      "service": "OpenAlex forward citations",
+      "query": "W2028723969",
+      "url": "https://api.openalex.org/works?filter=cites%3AW2028723969&per_page=100&select=id%2Cdoi%2Cdisplay_name%2Cpublication_date",
+      "total": 48,
+      "returned": 48,
+      "hits": [
+        [
+          "https://doi.org/10.1103/physreva.67.042313",
+          "Geometric theory of nonlocal two-qubit operations"
+        ],
+        [
+          "https://doi.org/10.1007/s11128-020-02748-9",
+          "On the universality of the quantum approximate optimization algorithm"
+        ],
+        [
+          "https://doi.org/10.1103/prxquantum.4.020327",
+          "Speeding Up Learning Quantum States Through Group Equivariant Convolutional Quantum Ansätze"
+        ],
+        [
+          "https://doi.org/10.22331/q-2024-12-04-1549",
+          "Improved simulation of quantum circuits dominated by free fermionic operations"
+        ],
+        [
+          "https://doi.org/10.12743/quanta.v11i1.199",
+          "Clifford Algebras, Spin Groups and Qubit Trees"
+        ],
+        [
+          "https://doi.org/10.1103/prxquantum.5.040349",
+          "Designs from Local Random Quantum Circuits with SU (d) Symmetry"
+        ],
+        [
+          "https://doi.org/10.1103/pt27-v2nj",
+          "Toward superpolynomial quantum speedup of equivariant quantum algorithms with SU (d) symmetry"
+        ],
+        [
+          "https://doi.org/10.12743/quanta.v13i1.265",
+          "On Classical Simulation of Quantum Circuits Composed of Clifford Gates"
+        ],
+        [
+          "https://doi.org/10.3390/e26050410",
+          "Geometric Algebra Jordan–Wigner Transformation for Quantum Simulation"
+        ],
+        [
+          "https://doi.org/10.1090/conm/305/05217",
+          "Geometric algebra in quantum information processing"
+        ],
+        [
+          "https://doi.org/10.1063/1.1476391",
+          "Noncommutative tori and universal sets of nonbinary quantum gates"
+        ],
+        [
+          "https://doi.org/10.1103/physreva.85.030303",
+          "Algorithmic approach to simulate Hamiltonian dynamics and an NMR simulation of quantum state transfer"
+        ],
+        [
+          "https://doi.org/10.1088/1751-8113/41/15/155205",
+          "Nilpotent adjacency matrices, random graphs and quantum random variables"
+        ],
+        [
+          "https://doi.org/10.1117/12.517863",
+          "Algebra of quantum computations with higher dimensional systems"
+        ],
+        [
+          "https://doi.org/10.1007/s10773-008-9826-7",
+          "Quantum Gates and Quantum Algorithms with Clifford Algebra Technique"
+        ],
+        [
+          "https://doi.org/10.1007/s10773-007-9522-z",
+          "Algebraic Criteria for Entanglement in Multipartite Systems"
+        ],
+        [
+          "https://doi.org/10.1007/s11128-012-0483-7",
+          "An improved formalism for quantum computation based on geometric algebra—case study: Grover’s search algorithm"
+        ],
+        [
+          "https://doi.org/10.1007/s00006-023-01279-7",
+          "Clifford Algebras, Quantum Neural Networks and Generalized Quantum Fourier Transform"
+        ],
+        [
+          "https://doi.org/10.3390/sym16060734",
+          "From Entanglement to Universality: A Multiparticle Spacetime Algebra Approach to Quantum Computational Gates Revisited"
+        ],
+        [
+          "https://doi.org/10.3390/sym18061024",
+          "Geometry of Quantum Information Beyond Complex Numbers: A Review from Clifford Algebras, Division Algebras and Hopf Fibrations"
+        ],
+        [
+          "https://doi.org/10.1088/1402-4896/ad52d3",
+          "Quantum Boltzmann machines: Clifford algebras and asymptotic analysis"
+        ],
+        [
+          "https://doi.org/10.26421/qic15.3-4-3",
+          "Quantum circuits and Spin(3n) groups"
+        ],
+        [
+          "https://doi.org/10.1142/s0217732320502399",
+          "Clifford algebras, algebraic spinors, quantum information and applications"
+        ],
+        [
+          "https://doi.org/10.1088/1612-202x/aa7d90",
+          "Permanents, bosons and linear optics"
+        ],
+        [
+          "https://doi.org/10.1103/hs1t-64zm",
+          "Holonomic multicontrolled gates for single-photon states"
+        ],
+        [
+          "https://doi.org/10.1007/s11128-018-2036-1",
+          "Effective simulation of state distribution in qubit chains"
+        ],
+        [
+          "https://doi.org/10.1142/s0219887820502060",
+          "A general formulation based on algebraic spinors for the quantum computation"
+        ],
+        [
+          "https://doi.org/10.1007/s00006-015-0623-0",
+          "An Approach by Representation of Algebras for Decoherence-Free Subspaces"
+        ],
+        [
+          "https://doi.org/10.48550/arxiv.quant-ph/0103119",
+          "Classical programmability is enough for quantum circuits universality in approximate sense"
+        ],
+        [
+          "https://doi.org/10.48550/arxiv.2411.04893",
+          "Efficient quantum pseudorandomness under conservation laws"
+        ],
+        [
+          "https://doi.org/10.48550/arxiv.quant-ph/0103127",
+          "Universal quantum processors with arbitrary radix n"
+        ],
+        [
+          "https://doi.org/10.48550/arxiv.quant-ph/0503230",
+          "Programmable Quantum Networks with Pure States"
+        ],
+        [
+          "https://doi.org/10.1109/phycon.2003.1237016",
+          "Quantum processors and controllers"
+        ],
+        [
+          "https://doi.org/10.1364/icqi.2001.pb26",
+          "Universal quantum processors with arbitrary radix n ? 2"
+        ],
+        [
+          "https://doi.org/10.48550/arxiv.quant-ph/0109010",
+          "Clifford algebras, noncommutative tori and universal quantum computers"
+        ],
+        [
+          "https://openalex.org/W1517715526",
+          "Clifford Algebra: A Case for Geometric and Ontological Unification"
+        ],
+        [
+          "https://doi.org/10.48550/arxiv.quant-ph/0512034",
+          "Quantum Information Processing with Low-Dimensional Systems"
+        ],
+        [
+          "https://doi.org/10.48550/arxiv.quant-ph/0409216",
+          "Stairway Quantum Computer"
+        ],
+        [
+          "https://doi.org/10.48550/arxiv.0903.1204",
+          "Quantum Information Science and Nanotechnology"
+        ],
+        [
+          "https://doi.org/10.48550/arxiv.2303.14231",
+          "Dagger linear logic and categorical quantum mechanics"
+        ],
+        [
+          "https://doi.org/10.48550/arxiv.quant-ph/0506109",
+          "Hyperspheres and control of spin chains"
+        ],
+        [
+          "https://doi.org/10.48550/arxiv.quant-ph/0307019",
+          "From Fermat's last theorem to the quantum computer"
+        ],
+        [
+          "https://doi.org/10.1007/s10773-015-2915-5",
+          "Geometry and Symmetric Coherent States of Three Qubits Systems"
+        ],
+        [
+          "https://doi.org/10.33693/2313-223x-2021-8-3-23-28",
+          "Jordan-Wigner Transformation and Qubits with Nontrivial Exchange Rule"
+        ],
+        [
+          "https://doi.org/10.1007/978-3-032-13301-4_17",
+          "Practically Implementable Minimal Universal Gate Sets for Multi-qudit Systems with Cryptographic Validation"
+        ],
+        [
+          "https://doi.org/10.70675/3428e678z613bz4b0azab5fz309782480629",
+          "Algèbres hypercomplexes pour le Calcul"
+        ],
+        [
+          "https://doi.org/10.70675/3191c599zf937z45b6zaa26z09e8e4a1423b",
+          "Évaluation de l'applicabilité de l'informatique quantique pour la résolution de problèmes dans le domaine du radar aéroporté"
+        ],
+        [
+          "https://doi.org/10.3390/axioms15070523",
+          "Geometric Algebra Quantum Gate Decomposition"
+        ]
+      ]
+    }
+  ]
+}

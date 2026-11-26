@@ -1,0 +1,4 @@
+Field echo, cross ratio and Hadamard scaling: symbolic identities verified.
+All ten signed three-wire Pauli conjugations verified by 8x8 matrices.
+Exceptional fugacities and boundary ghost: all monomials verified for 10 row placements on three free-boundary rectangles.
+Bounded-palette factors verified through line length six; all 512 3x3 Boolean assignments recover the direct permanent 26.

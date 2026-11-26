@@ -1,0 +1,12 @@
+cmd: python3 verification/check_native.py
+Python 3.12.0
+sympy 1.13.3
+Thu Nov 26 15:43:38 GMT 2026
+1x1 Fourier compilation: 7 rows x 364 columns; all 2 Boolean points agree. Scale {2: 173}.
+2x2 row-choice compilation: 5 rows x 154 columns; all 16 Boolean points agree. Scale {2: 73}.
+2x2 four independent edge choices: 9 rows x 1086 columns; all 16 Boolean points agree. Scale {2: 516}.
+real 7.40
+user 2.50
+sys 0.10
+exit status: 0
+Thu Nov 26 15:43:46 GMT 2026

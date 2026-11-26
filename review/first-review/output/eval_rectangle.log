@@ -1,0 +1,16 @@
+(0, 0, 0, 0) im==0 digits 1 8.4s
+(0, 0, 0, 1) im==0 digits 1 7.2s
+(0, 0, 1, 0) im==0 digits 1 6.9s
+(0, 0, 1, 1) im==0 digits 1 7.5s
+(0, 1, 0, 0) im==0 digits 1 12.1s
+(0, 1, 0, 1) im==0 digits 1 18.5s
+(0, 1, 1, 0) im==0 digits 273 16.5s
+(0, 1, 1, 1) im==0 digits 273 7.7s
+(1, 0, 0, 0) im==0 digits 1 6.9s
+(1, 0, 0, 1) im==0 digits 273 16.2s
+(1, 0, 1, 0) im==0 digits 1 16.9s
+(1, 0, 1, 1) im==0 digits 273 14.8s
+(1, 1, 0, 0) im==0 digits 1 6.5s
+(1, 1, 0, 1) im==0 digits 273 11.9s
+(1, 1, 1, 0) im==0 digits 273 15.5s
+(1, 1, 1, 1) im==0 digits 274 12.8s

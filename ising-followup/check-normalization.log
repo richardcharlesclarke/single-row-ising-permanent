@@ -1,0 +1,7 @@
+Zero-leading horizontal and vertical weight identities: exact.
+n=1 prime=257 zeta8=64 height=7 width=1444 scale=240: matched
+n=2 prime=257 zeta8=64 height=25 width=41640 scale=109: matched
+n=3 prime=257 zeta8=64 height=43 width=181064 scale=72: matched
+n=1 prime=65537 zeta8=4096 height=7 width=1444 scale=32339: matched
+n=2 prime=65537 zeta8=4096 height=25 width=41640 scale=27876: matched
+n=3 prime=65537 zeta8=4096 height=43 width=181064 scale=3678: matched
