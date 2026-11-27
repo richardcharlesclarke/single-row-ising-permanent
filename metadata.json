@@ -5,8 +5,8 @@
   "description": "An exact permanent projection on an open Ising square with one prescribed interior row of fixed field and one bond per matrix entry. At field fugacity 2 exact computation remains #P-hard for rational bonds in any fixed open ferromagnetic interval inside (0,1).",
   "datePublished": "2026-11-26",
   "inLanguage": "en",
-  "version": "1.0.0",
-  "url": "https://github.com/richardcharlesclarke/single-row-ising-permanent/releases/tag/v1.0.0",
+  "version": "2.0.0",
+  "url": "https://github.com/richardcharlesclarke/single-row-ising-permanent/releases/tag/v2.0.0",
   "license": "https://creativecommons.org/publicdomain/zero/1.0/",
   "keywords": [
     "Ising model",
@@ -32,46 +32,52 @@
     {
       "@type": "MediaObject",
       "encodingFormat": "application/pdf",
-      "contentUrl": "https://raw.githubusercontent.com/richardcharlesclarke/single-row-ising-permanent/v1.0.0/ising-second-row/ising-line.pdf"
+      "contentUrl": "https://raw.githubusercontent.com/richardcharlesclarke/single-row-ising-permanent/v2.0.0/ising-second-row/ising-line.pdf"
     },
     {
       "@type": "MediaObject",
       "encodingFormat": "application/x-tex",
-      "contentUrl": "https://raw.githubusercontent.com/richardcharlesclarke/single-row-ising-permanent/v1.0.0/ising-second-row/ising-line.tex"
+      "contentUrl": "https://raw.githubusercontent.com/richardcharlesclarke/single-row-ising-permanent/v2.0.0/ising-second-row/ising-line.tex"
     },
     {
       "@type": "MediaObject",
       "encodingFormat": "application/x-tex",
-      "contentUrl": "https://raw.githubusercontent.com/richardcharlesclarke/single-row-ising-permanent/v1.0.0/ising-second-row/normalisation.tex"
+      "contentUrl": "https://raw.githubusercontent.com/richardcharlesclarke/single-row-ising-permanent/v2.0.0/ising-second-row/normalisation.tex"
     }
   ],
   "hasPart": [
     {
       "@type": "CreativeWork",
       "name": "Verbatim human research prompts",
-      "url": "https://github.com/richardcharlesclarke/single-row-ising-permanent/blob/v1.0.0/process/USER-PROMPTS.md"
+      "url": "https://github.com/richardcharlesclarke/single-row-ising-permanent/blob/v2.0.0/process/USER-PROMPTS.md"
     },
     {
       "@type": "CreativeWork",
       "name": "Contributions and research chronology",
-      "url": "https://github.com/richardcharlesclarke/single-row-ising-permanent/blob/v1.0.0/process/RESEARCH-PATH.md"
+      "url": "https://github.com/richardcharlesclarke/single-row-ising-permanent/blob/v2.0.0/process/RESEARCH-PATH.md"
     },
     {
       "@type": "SoftwareSourceCode",
       "name": "Physical lattice contraction",
-      "url": "https://github.com/richardcharlesclarke/single-row-ising-permanent/blob/v1.0.0/ising-followup/general-run/contract_general.py"
+      "url": "https://github.com/richardcharlesclarke/single-row-ising-permanent/blob/v2.0.0/ising-followup/general-run/contract_general.py"
     },
     {
       "@type": "Dataset",
       "name": "Exact Boolean values on the general two-by-two construction",
-      "url": "https://github.com/richardcharlesclarke/single-row-ising-permanent/blob/v1.0.0/ising-followup/general-run/absolute-results.json"
+      "url": "https://github.com/richardcharlesclarke/single-row-ising-permanent/blob/v2.0.0/ising-followup/general-run/absolute-results.json"
+    },
+    {
+      "@type": "Dataset",
+      "name": "Order-two ferromagnetic counting verification code, lattice layouts and 7,184 exact partition values",
+      "url": "https://github.com/richardcharlesclarke/single-row-ising-permanent/releases/download/v2.0.0/ising-counting-two-by-two.zip"
     }
   ],
   "review": {
     "@type": "Review",
-    "name": "Technical model review by Claude Sonnet 5.5 with source correction",
+    "name": "Technical model review by Claude Sonnet 5.5 of the pre-version-1 manuscript with source correction",
     "url": "https://github.com/richardcharlesclarke/single-row-ising-permanent/blob/v1.0.0/review/README.md"
   },
   "sameAs": "https://www.alphaxiv.org/abs/2611.single-row-ising-permanent",
-  "identifier": "alphaXiv:2611.single-row-ising-permanent"
+  "identifier": "alphaXiv:2611.single-row-ising-permanent",
+  "dateModified": "2026-11-27"
 }

@@ -1,6 +1,6 @@
 # Research prompts from Dr Richard Clarke
 
-These are the eight messages Dr Richard Clarke sent in the Ising research chat, in order, from the choice of problem to the release of the preprint. The wording preserves the dictation transcript, including “icing magnet”. The opening question records the research motivation. The reduction in the paper uses an explicit Ising construction and the classical permanent completeness theorem.
+The first eight messages are those Dr Richard Clarke sent in the Ising research chat, in order, from the choice of problem to the release of the preprint. The wording preserves the dictation transcript, including “icing magnet”. The opening question records the research motivation. The reduction in the paper uses an explicit Ising construction and the classical permanent completeness theorem.
 
 ## Choosing a research question
 
@@ -33,3 +33,21 @@ Right, let’s put those checks and the narrower novelty claim into the Ising pa
 ## Authorising publication
 
 Okay, cool, let's, let's go ahead and publish it then. Same as before. Same process, same decisions that we've made. Make sure that it's, I'm not an author but a correspondent. I'm happy to, in fact, keen to publish the prompts. I think this is a new thread, so I think all of the prompts in here are relevant to this paper. Let's do it. Let me know when it's online
+
+## Testing the ferromagnetic counting construction after version one
+
+Right, let’s close that last computational gap. Can you build the two-by-two example for the ferromagnetic counting proof and run it end to end to see whether we recover the permanent?
+
+## Incorporating the calculation in the paper
+
+Hey, okay, so that's very useful and we will definitely need to make an update that, that includes that new, I hesitate to call it a result, but that new gap closing. Okay good. And we'll need to both, as you know, include a paragraph where we said that I think there's a section of the paper that says that this is pending. We need to remove that, edit it appropriately and include the data here. Secondly, I have a question. I'm just going to paste in one sec. Stand by
+
+## Checking the wording of the manuscript
+
+**Editorial question for the Ising paper**
+
+Does any passage in *A boundary-to-interior transition for the Ising partition polynomial* risk making a reader mistake the computational result for a physical claim about the magnet?
+
+The row placement is literal. The paper compares two open square lattices with independently adjustable bonds and the same uniform field applied along one row. With the field on the boundary, the partition polynomial can be computed efficiently. With the field one row inward, it can encode the permanent for the field values specified in the theorem. The word *transition* describes that change in exact computational complexity. A reader coming from statistical mechanics might initially take it to mean a thermodynamic phase transition.
+
+This concern came from a later voice discussion. The phrase “pushing the fence” originated there too. Neither came from the earlier paper reviews. What I’d like to know is whether the manuscript itself gives a reader any reason to make that mistake. If so, which sentence creates the ambiguity, and what is the smallest edit that would clear it up? If the text is already clear, I’m happy to leave it as written.
