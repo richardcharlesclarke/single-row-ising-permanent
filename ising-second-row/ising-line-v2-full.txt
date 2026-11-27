@@ -1,0 +1,355 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm,booktabs,xcolor,hyperref}
+\usepackage[margin=24mm,top=21mm,bottom=23mm]{geometry}
+\definecolor{ink}{HTML}{164A56}
+\hypersetup{colorlinks=true,allcolors=ink,pdftitle={A boundary-to-interior transition for the Ising partition polynomial},pdfauthor={}}
+\newcommand{\ket}[1]{|#1\rangle}
+\newcommand{\bra}[1]{\langle #1|}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\per}{\operatorname{per}}
+\newcommand{\VP}{\mathsf{VP}}
+\newcommand{\VNP}{\mathsf{VNP}}
+\newcommand{\C}{\mathbb C}
+\newcommand{\eqs}{\doteq}
+\newcommand{\id}{I}
+\newcommand{\fieldgrid}[1]{%
+  \setlength{\unitlength}{1mm}\begin{picture}(58,19)
+  {\color{black!40}\linethickness{0.35pt}
+   \multiput(2,1)(0,4){5}{\line(1,0){54}}
+   \multiput(2,1)(6,0){10}{\line(0,1){16}}}
+  {\color{ink}\linethickness{1.4pt}
+   \put(2,#1){\line(1,0){54}}
+   \multiput(2,#1)(6,0){10}{\circle*{1.65}}}
+  \end{picture}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\setlength{\emergencystretch}{1.25em}
+\begin{document}
+\begin{center}
+{\Large\bfseries A boundary-to-interior transition for the\\[3pt] Ising partition polynomial}\par
+\vspace{7pt}
+Research direction and correspondence: Dr Richard Clarke\\
+\href{mailto:richardcharlesclarke@gmail.com}{richardcharlesclarke@gmail.com}\\[3pt]
+Preprint, version 2.0.0 $\cdot$ 27 November 2026
+\end{center}
+\begin{abstract}\noindent
+Consider an open square Ising lattice with a separate coupling on each edge and a single uniform magnetic field along one row. At the boundary the partition polynomial has polynomial-size arithmetic circuits. Moving the field one lattice spacing into the sample makes the family $\VNP$-complete over $\C$ for every fixed complex field fugacity $h\notin\{0,1,-1\}$. Each of those three exceptional fugacities has a polynomial-size circuit at any depth. The hardness proof realizes each variable of a permanent as the disagreement weight of one edge. All other edge weights are constants, and every spin is summed freely. At $h=2$, exact numerical evaluation is also $\#\mathsf P$-hard with all bond weights rational and in any fixed nonempty open subinterval of $(0,1)$. An exact contraction of the full two-by-two construction recovers both permanent monomials and their predicted common coefficient.
+\end{abstract}
+
+\section{The model and the threshold}
+For the $N\times N$ nearest-neighbour grid $G_N$ with free boundaries, let $L_k$ be row $k$ counted from the top. Define
+\begin{equation}
+ Z_{N,k,h}(\boldsymbol z)=
+ \sum_{s\in\{0,1\}^{V(G_N)}}\ \prod_{v\in L_k}h^{s_v}
+ \prod_{e=uv\in E(G_N)}z_e^{s_u\oplus s_v}.                 \label{eq:model}
+\end{equation}
+An edge has weight 1 for equal spins and $z_e$ for unequal spins. The field gives spin one weight $h$ relative to spin zero. For a real Ising interaction $J_e$, the ratio is $z_e=e^{-2\beta J_e}$ after removing a nonzero scalar. At $h=0$ the convention $0^0=1$ pins the field row to zero.
+
+\begin{theorem}\label{th:main}
+If $k$ is a boundary row, the family \eqref{eq:model} belongs to $\VP_{\C}$ for every fixed $h$. At any row position the same holds for $h=0,1,-1$. For any sequence $2\le k(N)\le N-1$ for $N\ge3$ and any fixed $h\in\C\setminus\{0,1,-1\}$, the family is $\VNP_{\C}$-complete under polynomial projections. In the projection from the permanent, each matrix entry occurs on exactly one edge.
+\end{theorem}
+
+A polynomial projection substitutes a constant or one input variable for each variable of a polynomial at a polynomially larger size. In particular, a compact exact arithmetic circuit for all second-row lattices at $h=2$ would give one for the permanent. The circuit lower bound in the recent permanent preprint \cite[Theorem~1.1]{OAI}, if correct, therefore rules out polynomial-size circuits here. The projection and the numerical hardness theorem below are independent of that external result. The arithmetic model permits complex constants and addition, subtraction and multiplication. For positive real $h\ne1$, agreement on the open ferromagnetic box $0<z_e<1$ is a polynomial identity, so the same implication holds there.
+
+\begin{center}
+\begin{tabular}{@{}c@{\hspace{9mm}}c@{}}
+\fieldgrid{17}&\fieldgrid{13}\\
+\small Field on the boundary & \small Field one row inside
+\end{tabular}
+\end{center}
+\noindent\small The dots mark sites with the same field. Both lattices have open boundaries and separately adjustable bonds.\normalsize
+\newpage
+\section{The easy cases and the transfer matrix}
+For a boundary row, add one exterior spin and connect it to every field site with disagreement weight $h$. Conditioning the new spin to zero recovers \eqref{eq:model}. By spin reversal, summing its two values gives twice \eqref{eq:model}. First treat the auxiliary-edge weights as indeterminates and specialize them to $h$ after obtaining a polynomial circuit. All new edges lie in the exterior face, so the zero-field planar Pfaffian calculation applies \cite{Fisher,Boundary}. It gives polynomial-size arithmetic circuits with independent bond variables. For example, the high-temperature expansion has edge weights $(1-z_e)/(1+z_e)$ and a product of factors $(1+z_e)/2$. The Fisher dimer construction evaluates its even-subgraph sum by one Pfaffian. Rational factors may be cleared by polynomial-degree division elimination \cite{Strassen}, using a generic expansion point with nonzero denominators.
+
+At $h=1$ the field disappears. At $h=0$ require equality along every horizontal edge of the field row in the zero-field model. The two common spin values contribute equally, so half of this polynomial is the pinned-row answer. At $h=-1$ an odd number of field sites gives zero by spin reversal. For even width, pair successive field sites. The product of the two field signs in a pair is $(-1)^{s_u\oplus s_v}$, so negating the $z_e$ on those disjoint edges absorbs the entire field into a zero-field planar model.
+
+For the remaining cases we first use a height-$r$ rectangle with the field on row two. Read from left to right. On the $2^r$ spin configurations of a column, $X$ flips a bit and $Z=\diag(1,-1)$. Put $R_j(a)=I+aX_j$ and $D=\diag(1,h)$ on row two. A horizontal edge between two columns gives $R_j(z_e)$. A vertical edge of the new column supplies the diagonal factor
+\[
+ E_{j,j+1}(z)=\tfrac{1+z}{2}I+\tfrac{1-z}{2}Z_jZ_{j+1}.
+\]
+Each new column acts by $D E R$, with products of these vertical and horizontal factors. Idle horizontal bonds have $z=0$, idle vertical bonds have $z=1$. The left and right end vectors are both all ones. The first column supplies one additional $D$ if its vertical bonds are idle.
+
+\begin{lemma}\label{lem:field}
+For $h\notin\{0,1,-1\}$ a constant number of columns realizes $D^{-1}$ and a Hadamard matrix on row two, up to nonzero known scalars. One can therefore use bare $R$, bare $E$, and $I+tZ_2$ for constant $t$.
+\end{lemma}
+\begin{proof}
+Here $A\eqs B$ means proportional by a nonzero constant independent of all permanent variables. Choose $a^2=1-(1+h)^2/h$. The legal steps $T_\pm=D R_2(\pm a)$ have trace $1+h$ and determinant $(1+h)^2$ on the active wire. Cayley--Hamilton gives $T_\pm^3=-(1+h)^3I$, so their inverses are available. Since $R(-a)R(a)=(1-a^2)I$,
+\[
+ T_-^{-1}D T_+^{-1}=(1-a^2)^{-1}D^{-1}.
+\]
+This cancels the first-column field and allows a bare $E R$ after each programmed column.
+
+In the $X$ eigenbasis, bare $R(b)$ has eigenvalues $1+b,1-b$. Any nonzero diagonal ratio $q\ne-1$ is obtained with $b=(1-q)/(1+q)$, and ratio $-1$ is obtained by composing two ratios $i$. In this basis $D\eqs M=\left(\begin{smallmatrix}1&c\\c&1\end{smallmatrix}\right)$, with $c=(1-h)/(1+h)$, $c\ne0$ and $c^2\ne1$. The matrix $B=M\diag(1,u)M$ has entries $1+c^2u, c(1+u), c(1+u), c^2+u$. Choose a complex root of
+\[
+ 2c^2(1+u)^2+(1-c^2)^2u=0.
+\]
+Such a root is finite and differs from $0,-1$. Hence $B_{11}B_{22}/(B_{12}B_{21})=-1$ and all four entries are nonzero. Left and right diagonal rescalings can set the first row and first column to ones, forcing the remaining entry to $-1$. This is the unnormalized Hadamard $H_0$. A Hadamard basis change preserves $H_0$ itself, and conjugation by $H_0$ sends $X$ to $Z$.
+\end{proof}
+
+\newpage
+\section{A two-wire interaction from row two}
+We give a lattice implementation of the second-wire control mechanism of Vlasov \cite{Vlasov}. Normalize each conjugating gate as $U_P=(I+iP)/\sqrt2$. All the rotations about $X_j$ and $Z_jZ_{j+1}$ and their inverses are bare transfer operations up to scalar. Lemma~\ref{lem:field} also supplies the rotation about $Z_2$. Conjugate $Z_2$ successively by the ten $U_P$ in the table. The identity $U_P B U_P^{-1}=iPB$ for anticommuting Paulis verifies every column. A three-letter word lists the operators on rows 1, 2 and 3.
+\begin{center}\small
+\begin{tabular}{@{}rll@{\hspace{12mm}}rll@{}}\toprule
+Step & Axis $P$ & Image of $Z_2$ & Step & Axis $P$ & Image of $Z_2$\\\midrule
+1 & $X_2$ & $IYI$ & 6 & $X_3$ & $YZY$\\
+2 & $Z_1Z_2$ & $ZXI$ & 7 & $Z_1Z_2$ & $XIY$\\
+3 & $X_1$ & $YXI$ & 8 & $Z_2Z_3$ & $XZX$\\
+4 & $Z_2Z_3$ & $-YYZ$ & 9 & $X_2$ & $XYX$\\
+5 & $X_2$ & $YZZ$ & 10 & $Z_2$ & $XXX$\\\bottomrule
+\end{tabular}
+\end{center}
+Consequently $I+t X_1X_2X_3$ is available for every constant $t$. Change to the $X$ eigenbasis on every wire from here on, using the orthonormal Hadamard $H=H_0/\sqrt2$. Write $X,Y,Z$ for the Paulis in this new basis. A free end becomes $2^{r/2}\ket{0^r}$. Reserve wire 1 in $\ket0$. The three-wire operator becomes $I+tZ_1Z_2Z_3$ and leaves this spectator unchanged, acting on wires 2 and 3 as $I+tZ_2Z_3$. Individual columns may disturb the spectator, but the complete conjugated operation restores it on every input of the two data wires.
+
+\paragraph{Placing the interaction.}
+Write $S=\diag(1,i)$. Conjugating the available rotation $e^{i\pi XX/4}$ on adjacent wires by $S\otimes S$ gives $e^{i\pi YY/4}$. Their product followed by $S^{-1}\otimes S^{-1}$ fixes $00$, exchanges $01$ and $10$, and negates $11$. This signed swap is its own inverse. Use $O(r)$ adjacent signed swaps within wires $2,\ldots,r$ to move any chosen pair to positions 2 and 3. Apply the diagonal interaction and undo the swaps. The signs cancel on each basis vector, so $I+tZ_jZ_k$ can be placed on any chosen pair of data wires \cite{JM}. To realize the multiplier $w^{bd}$ on bits $b,d$ for $w\ne0$, choose $\eta^2=w$ with $\eta\ne-1$. Then
+\[
+ w^{bd}=\eta^b\eta^d\,\eta^{-(b\oplus d)} .
+\]
+The first two phases are one-wire gates. The third is a nonzero scalar times $I+tZ_jZ_k$ with $t=(1-\eta^{-1})/(1+\eta^{-1})$.
+
+\paragraph{A variable on one physical edge.}
+Encode a bit in two adjacent wires as $\ket{0_L}=\ket{00}$, $\ket{1_L}=\ket{11}$. On this space $X_L=X_jX_{j+1}$ and $Z_L=Z_j$. The logical Hadamard is available because $(I+iZ_L)(I+iX_L)(I+iZ_L)=2iH_{0,L}$. A single vertical bond with disagreement variable $x$ acts as $[(1+x)I+(1-x)X_L]/2$. Conjugation by $H_{0,L}/\sqrt2$ gives $\diag(1,x)$ on the encoded bit. The compiler uses $H_{0,L}$ on both sides, giving $2\diag(1,x)$ per matrix entry. The bond has weights exactly $(1,x)$ and every surrounding gate is constant. Acting on encoded zero, $(I+X_L)$ prepares $\ket{0_L}+\ket{1_L}$, and its transpose gives the corresponding free sum at the output. Both operations come, up to scalar, from a vertical bond of disagreement weight zero.
+
+\newpage
+\section{An exact projection of the permanent}\label{sec:projection}
+Let $A=(x_{ij})$ be an $n\times n$ matrix. We want the product of entries selected by a Boolean array $b=(b_{ij})$, summed over arrays with one selected entry in every row and column. Choose $\ell=\lceil\log_2(n+1)\rceil$, $m=2^\ell$ and a primitive $m$th root of unity $\zeta$. For $0\le s\le n$ the following filter is exact:
+\[
+ \sum_{u=0}^{m-1}\zeta^{u(s-1)}=m\,\mathbf1_{s=1}.
+\]
+Use $n^2$ encoded bits for the array and $2n\ell$ more for the binary digits of row labels $u_i$ and column labels $v_j$. Prepare the unnormalized sum on every bit. Apply the variable gate once per array entry. Add the one-bit phases for $-u_i$ and $-v_j$ and the two-bit phases coupling each $b_{ij}$ to the digits of $u_i,v_j$. A digit at place $d$ couples with $w=\zeta^{2^d}$, using one rail per encoded bit. Contract with the sum on every bit. The result before the known transfer scalars is
+\begin{align*}
+ &\sum_{b,u,v}\left(\prod_{i,j}x_{ij}^{b_{ij}}\right)
+ \zeta^{\sum_i u_i(\sum_j b_{ij}-1)+\sum_j v_j(\sum_i b_{ij}-1)}
+   =m^{2n}\per(A).
+\end{align*}
+There are $B=n^2+2n\ell$ bits, $r=2B+1$ physical wires, and $O(n^2\ell+B)$ gates before routing. A routed two-bit gate takes $O(r)$ columns. Each bare operation and field correction has constant overhead. The rectangle therefore has polynomial height and width. Appendix~\ref{app:normalisation} fixes the gate conventions and derives the absolute coefficient of $\per(A)$ in the rectangle. Equation~\eqref{eq:rectangle-scale} gives it as a product of nonzero constants independent of every $x_{ij}$.
+
+\paragraph{Square padding and the other interior rows.}
+Pick $N$ larger than the rectangle's width by at least three and larger than twice its height by at least six. Place the field wire at $k(N)$ and the spectator on one of its two sides. Point the remaining wires towards the larger side, reflecting the construction if necessary. Every interior position allows this placement. Give all edges incident to added vertices neutral weight $z=1$. Every added vertex contributes $2$, or $1+h$ on the field row. These factors are nonzero. Two adjacent added vertices outside the field row may be reserved in the extra columns. If the padded scalar is $C'$, changing their mutual disagreement weight from 1 to $2/C'-1$ multiplies it by $1/C'$. Thus the resulting square has partition polynomial exactly $\per(A)$ under a literal variable-or-constant substitution.
+
+\paragraph{Membership and conclusion.}
+The degree and number of variables in \eqref{eq:model} are polynomial in $N$. On Boolean spins, put $d_{uv}=s_u+s_v-2s_us_v$. The summand in \eqref{eq:model} is a polynomial-size product of factors $1+(z_e-1)d_{uv}$ and $1+(h-1)s_v$. This is Valiant's $\VNP$ membership criterion. Completeness follows from the completeness of the complex permanent \cite{Valiant}. Together with the easy cases this proves Theorem~\ref{th:main}.
+
+\paragraph{Scope.}
+For a positive physical field this gives an exact symbolic obstruction even if all bond ratios lie in a small open interval of positive values. The proof evaluates the symbolic polynomial at some nonphysical constants to exhibit the permanent. Fixing every bond to the same value leaves a univariate polynomial of polynomial degree and removes this source of hardness. Approximate thermodynamic quantities and sampling are separate problems.
+
+\newpage
+\section{Exact evaluation at physical bond weights}
+Complex edge choices in the projection yield a lower bound for symbolic arithmetic on an open physical domain. There is also a statement about the usual bit model of computation. A rational partition value is given as an exact rational numerator and denominator.
+
+\begin{theorem}
+Fix $h=2$, free boundary conditions, and row two of the square. Computing the exact value of \eqref{eq:model} on rational bond weights in any fixed nonempty open interval $J\subset(0,1)$ is $\#\mathsf P$-hard under polynomial-time nonadaptive Turing reductions.
+\end{theorem}
+\begin{proof}
+We give a version of the encoding whose edge constants belong to a fixed finite set of algebraic numbers for every $0$--$1$ input matrix, independently of $n$. Keep the $n^2$ proposed entries. For every pair $b,d$ in a common row or column introduce a fresh bit $t$, summed at both ends as above. The factor
+\[
+ (1-i)^{b+d}\sum_{t=0}^1 i^{t(b+d)}
+ =\begin{cases}2,&(b,d)\ne(1,1),\\ 0,&b=d=1\end{cases}
+\]
+uses two one-bit weights and two controlled phases. It enforces at most one selected entry in each line. For each row or column use one further bit $t$ to produce $\sum_t(-1)^{t(1+\sum b)}$, equal to two for odd occupancy and zero for even occupancy. Together these constraints enforce exactly one. The surviving assignments have equal nonzero normalization. The variable gates are now used only at $x_{ij}=0,1$. All controls, routes and filters come from a finite algebraic gate list. Their number is polynomial in $n$. In padding the square leave the multiplicative scalar in place and use neutral edges throughout. Tracking that nonzero scalar uses polynomially many multiplications of fixed algebraic constants and powers of two and three.
+
+Use the rational field-cancellation and Hadamard words for $h=2$ in the appendix. Set $\theta=e^{\pi i/4}$ and $K=\mathbb Q(\theta)$. The two controlled phases above have weights $i$ and $-1$, with square roots $\theta$ and $i$. Their one-wire factors, the exclusion weight $1-i$, the signed swaps and the normalized edge replacements all have coefficients in $K$. Thus every physical edge weight $\alpha$ belongs to a fixed finite subset of $K$. Write $\alpha=r_\alpha(\theta)$ with $r_\alpha\in\mathbb Q[T]$ of degree at most three. Choose $b_0\in J\cap\mathbb Q$ and put
+\[
+ p_\alpha(T)=r_\alpha(T)+(b_0-r_\alpha(0))(1+T^4).
+\]
+Then $p_\alpha(0)=b_0$ and $p_\alpha(\theta)=\alpha$. Continuity and finiteness give a fixed integer $q>0$ such that every $p_\alpha$ maps $[0,1/q]$ into $J$.
+
+Write $M=2N(N-1)$ for the number of edges and $D=4M$. Multiaffinity in the edges gives $\deg Q\le D$ for $Q(T)=Z_{N,2,2}((p_{\alpha_e}(T))_e)$. Query $Q$ at $t_j=j/(qD)$ for $0\le j\le D$. Every query uses rational bond weights in $J$ and can be specified before any answer arrives. For a fixed common denominator $A_0$ of the coefficients of the $p_\alpha$, every sampled edge denominator divides $L=A_0(qD)^4$. Hence $L^M Q(t_j)$ is an integer. The $2^{N^2}$ spin configurations each weigh at most $2^N$, so each exact answer uses $O(M\log(M+2)+N^2)$ bits.
+
+Evaluate the Lagrange formula at $\theta$. Its $j$th basis polynomial there equals
+\[
+ \frac{\prod_{0\le k\le D,\, k\ne j}(qD\theta-k)}
+      {(-1)^{D-j}j!(D-j)!}.
+\]
+The common denominator $L^M D!$ suffices for the weighted sum. In the basis $1,\theta,\theta^2,\theta^3$, reduction by $\theta^4=-1$ never increases the sum of absolute coefficient values. The displayed numerator has coefficient sum at most $((q+1)D)^D$. The resulting rational coordinates and all intermediate products therefore have polynomial bit length. The nonzero scale is a product of polynomially many factors from a fixed finite subset of $K$. Clearing their fixed denominators and applying the same coefficient bound gives polynomial bit length for the scale. Inversion uses a four-dimensional rational linear system for multiplication by this element. Dividing $Q(\theta)$ by the scale recovers the $0$--$1$ permanent in polynomial bit time with $4M+1$ nonadaptive oracle queries. This proves the claim by Valiant's counting theorem \cite{ValiantCount}.
+\end{proof}
+
+The oracle evaluates different assignments to the individual bonds. It need only accept weights arbitrarily near, for example, $1/2$. This statement concerns exact values. It allows no conclusion about the precision needed to approximate a positive-temperature partition function.
+
+\section{Relation to earlier work}
+The tractable boundary case has a direct antecedent. Liu et al. replace boundary fields by bonds to one exterior spin \cite[Sec.~II.C, Eqs.~(11)--(12)]{Boundary}. McCoy and Wu compute the magnetization on the second row with the field on the boundary \cite[Sec.~9]{McCoyWu}. The $h=-1$ pairing used here is the edge-sign transformation for a pair of imaginary-field sites in Minami \cite[Sec.~4, Eqs.~(41)--(44)]{Minami}. Chang and Suzuki study fields on an interior line. Their exact central-row example places the field on extra spins inserted into bonds, each coupled with opposite signs to its two neighbouring vertex spins \cite[Sec.~6]{Chang}. Our comparison with that paper is limited to the publisher's introduction, section previews and conclusion.
+
+The computational role of the second wire also predates this work. Vlasov includes separately selectable rotations on wires one and two in a universal gate set and identifies the second-wire generator with a cubic Majorana operator \cite[Sec.~III.B, Eq.~(3.2)]{Vlasov}. Encoded gates and their routing draw on matchgate constructions \cite{JM,BG}. In particular, Brod and Galv\~ao's Theorem~III.1 assumes an additional parity-preserving two-qubit unitary. Our fixed row field acts on one wire in every column and mixes parity in the occupation basis. Lemma~\ref{lem:field} supplies the exact selectable operations needed to use the earlier mechanism here.
+
+The square-lattice completeness construction of Van den Nest, D\"ur and Briegel encodes the input in a pattern of site fields \cite[Eqs.~(6)--(7)]{VdN}. The crossing gadget of Karimipour and Zarei likewise changes local fields \cite[Fig.~11, Eq.~(38)]{KZ}. De las Cuevas et al. obtain hardness for estimating a normalized partition value with open boundaries and a common complex field at \emph{every} site of a varying planar circuit graph \cite[Sec.~V.B, Result~2]{DLQ}. Meng and Pan's apex construction connects the extra vertex to every vertex of a cubic planar source graph \cite[Sec.~8, Lemmas~42--43]{MengPan}. Our auxiliary-spin representation of the field connects that spin only to the prescribed row. Barahona's planar cubic instance applies a field at every vertex \cite[Sec.~4.3]{Barahona}. Kotek's evaluations likewise weight the chosen vertex set throughout a varying graph \cite[Theorem~2, Definition~4]{Kotek}. For exact numerical evaluation, Jerrum and Sinclair already prove ferromagnetic counting hardness by interpolation on unrestricted graphs, even at zero field \cite[Sec.~6, Theorem~15]{JS}.
+
+Our contribution is the exact permanent projection on an open square with a common fugacity $h\notin\{0,1,-1\}$ confined to one prescribed interior row. Each matrix entry is the literal disagreement weight of one bond, and the free spin sum has unit overall normalization after padding. At $h=2$ the same geometry permits a reduction to exact evaluation with all bond weights rational in any fixed open interval $J\subset(0,1)$. We found no earlier derivation of either restricted statement in the works examined. The circuit lower-bound consequence additionally invokes the permanent lower bound in \cite{OAI}.
+
+\section{Exact lattice checks}
+The normalized compiler at $h=2$ was run on the full Fourier construction of Section~\ref{sec:projection} for a $2\times2$ matrix. It emits a free $25\times41{,}640$ rectangle (1,041,000 sites). The twelve encoded bits comprise four entry bits and eight Fourier-label bits. Each entry is the disagreement weight on one vertical bond. Numbering rows and columns from zero, the upper endpoints of these four bonds are $(1,128),(3,184),(5,240),(7,296)$ in matrix row order.
+
+A separate contraction takes the physical bond list, field position and integer offsets marking 629 intervals. It forms each interval's transfer matrix directly from its columns, including the row field in every column. At most three rows participate in any single interval. A Walsh change of basis at the interval endpoints cancels between successive matrices. The initial and terminal sums each have 4,096 supported configurations. Joining the measured transitions between them and including the two free ends gives the absolute spin sum in $\mathbb{Q}(e^{i\pi/4})$. The calculation uses neither the compiler's scale nor its intended gate matrices.
+
+Write the four inputs in row order as $a,b,c,d$. On the sixteen Boolean matrices, the physical sum was zero nine times, $C_{2,2}$ six times, and $2C_{2,2}$ on the all-ones matrix. At every point it equalled $C_{2,2}(ad+bc)$ with the absolute $C_{2,2}$ of Eq.~\eqref{eq:two-scale}. Each input labels one edge, so the spin sum is affine in each input separately. The Boolean table therefore determines the entire complex polynomial. This calculation contracts the rectangle. The extension to a square uses the padding identity in Section~\ref{sec:projection}.
+
+Two additional checks have different scopes. The closed normalization formula matches the general compiler's accumulated scale at orders $1,2,3$, reduced modulo both 257 and 65537. Earlier short encodings gave $5\times802$ and $9\times1086$ rectangles. A blind evaluator independently recovered $2^{631}7^{98}(ad+bc)/(3^{184}11^6)$ on the former. Its smaller coefficient belongs to that different construction.
+
+\paragraph{End-to-end check of the ferromagnetic counting reduction.}
+For each of the sixteen binary $2\times2$ matrices, we tested the exclusion and parity construction of Section~5 at $h=2$. Using the four-cycle of row and column pairs specific to order two, we placed the four matrix-entry bits and all eight constraint bits on an $8\times8$ square. At each of 449 interpolation nodes, we computed its partition function exactly with all 112 bond weights rational and strictly between $0.49$ and $0.51$. From these 7,184 positive partition values, interpolation and division by the predicted input-dependent scale recovered $ad+bc$ in every case. Nine matrices gave permanent zero, six gave one, and the all-ones matrix gave two. A separate contraction of the full $25\times41{,}672$ compiled rectangle at its native algebraic weights also recovered all sixteen permanents. The accompanying \href{https://github.com/richardcharlesclarke/single-row-ising-permanent/releases/download/v2.0.0/ising-counting-two-by-two.zip}{computational supplement} contains the bond layouts, exact rational values and verification code.
+
+\paragraph{Contributions and technical review.}
+Dr Richard Clarke chose the problem, set the scientific and priority criteria, and directed the investigation. OpenAI Codex developed the argument, wrote the manuscript and programs, and performed the full Fourier-lattice contraction. The main research chat records \mbox{gpt-6.2-astra} with reasoning effort set to ultra.
+
+Claude Sonnet 5.5 wrote the blind evaluator for the earlier short rectangle. In its second review, at medium effort, it audited the arbitrary-size normalization and reran the supplied exact calculation on all sixteen inputs to the full two-by-two Fourier construction. Its own program read the physical bonds directly and completed nine spot checks modulo 65,537. The independent all-ones run stopped before completion. Claude found no error affecting the theorem. Codex ran the ferromagnetic counting check reported above after this review. This preprint has received no human peer review.
+
+The \href{https://github.com/richardcharlesclarke/single-row-ising-permanent/releases/tag/v2.0.0}{version 2.0.0 archive} includes the \href{https://github.com/richardcharlesclarke/single-row-ising-permanent/blob/v2.0.0/process/USER-PROMPTS.md}{research prompts}, source code, exact outputs and records of the technical review. The \href{https://github.com/richardcharlesclarke/single-row-ising-permanent/releases/tag/v1.0.0}{version 1.0.0 archive} preserves the earlier release. Original release material is dedicated under \href{https://creativecommons.org/publicdomain/zero/1.0/}{CC0 1.0}.
+\appendix
+\section{Absolute normalization of the Fourier construction}\label{app:normalisation}
+Let $A=(x_{ij})$ have order $n\geq1$, let $M=n^2$ count its entries, and put
+$\ell=\lceil\log_2(n+1)\rceil$, $m=2^\ell$, $B=M+2n\ell$ and $r=2B+1$.
+For each fixed $h\notin\{0,1,-1\}$ we specify the scalar of the rectangle
+before padding. An \emph{ideal edge} may have any required pair of weights
+$(p,q)$ for agreement and disagreement. A \emph{normalized edge} has weights
+$(1,z)$. Expand the ideal gates into ideal edges indexed by $j$, and let $t$
+count the normalized edges used to implement them by the rules below. Then
+\begin{equation}\label{eq:rectangle-scale}
+ Z_{\rm rect}(A)=C_{n,h}\per(A),\qquad
+ C_{n,h}=2^r\,m^{2n}\,2^M\,\kappa^{\,t+1}\prod_j\lambda_j .
+\end{equation}
+Here $\lambda_j$ is the physical factor multiplying the $j$th ideal edge,
+and $\kappa$ is the factor for cancelling the field of one column.
+
+\paragraph{Cancelling the field.}
+Set $s=1+h$ and use $a$ and $T_\pm$ from Lemma~\ref{lem:field}.
+Since $T_\pm^3=-s^3 I$, five physical columns, each including the field
+on row two, give
+\[
+ T_-^2 D T_+^2=s^6 T_-^{-1}D T_+^{-1}
+ =\frac{s^6}{1-a^2}D^{-1}=\kappa D^{-1},\qquad \kappa=h(1+h)^4 .
+\]
+This identity includes $a=0$. Append the block to the initial field-only
+column and to each column implementing a normalized edge. If such an edge
+has transfer $P$, the resulting block acts by $\kappa D^{-1}DP=\kappa P$,
+also for singular $P$. A deliberate application of $D$ inside a gate uses
+an additional idle column. The cancellation blocks therefore number $t+1$.
+
+\paragraph{Edge factors.}
+For $p\ne0$ either orientation uses one normalized edge with $z=q/p$ and
+factor $\lambda_j=1/p$. A horizontal edge with $p=0$ and $q\ne0$ calls for
+$qX$. Two normalized horizontal edges give $R(i)^2=2iX$, hence
+$\lambda_j=2i/q$. For a vertical edge with $p=0$ and $q\ne0$, place a vertical
+equality projector ($z=0$) between two such flips on one endpoint. The five
+normalized edges give $-4$ times the disagreement projector, hence
+$\lambda_j=-4/q$. The pair $(0,0)$ never occurs. Each matrix variable enters
+as $(1,x_{ij})$ with $\lambda_j=1$. All divisions in these rules are by nonzero
+constants.
+
+\paragraph{Exact gate conventions.}
+In the occupation basis, $[u,v]=\diag(u,v)$ is one ideal horizontal edge
+with $(p,q)=((u+v)/2,(u-v)/2)$. To fix the scalar of the row-two Hadamard,
+write $D_o=s_0 M_c$ in this basis, where $s_0=(1+h)/2$ and
+$M_c=\left(\begin{smallmatrix}1&c\\c&1\end{smallmatrix}\right)$,
+$c=(1-h)/(1+h)$. Let $u$ solve the quadratic in Lemma~\ref{lem:field}
+and set $G=M_c[1,u]M_c$. The root satisfies $u\ne0,-1$ and
+$G_{11}G_{22}=-G_{12}G_{21}\ne0$. With $L=[1/G_{11},1/G_{21}]$ and
+$V=[1,G_{11}/G_{12}]$ the exact word is
+\[
+ (L/s_0^2)\,D_o[1,u]D_o V=H_0,\qquad
+ H_0=\begin{pmatrix}1&1\\1&-1\end{pmatrix}.
+\]
+Consequently $H_0[p/2,q/2]H_0$ in occupation coordinates realizes a
+spin-diagonal pair $(p,q)$ on row two, including pairs with one zero entry.
+In the ten-step conjugation choose $I+iP$ and $(I-iP)/2$ for the forward
+and inverse factors. This implements the prescribed diagonal multiplier
+exactly on the two ports and restores the spectator. Route using the signed
+swap with amplitudes $1,1,1,-1$ on its four basis transitions. The reverse
+route cancels the signs, while both routes contribute their edge factors.
+
+\paragraph{Free ends and the square.}
+On a logical bit the exact $H_{0,L}$ is
+$(I+iZ_L)(I+iX_L)(I+iZ_L)/(2i)$. Sandwiching the sole $(1,x)$ edge
+between two copies gives $2\diag(1,x)$, which accounts for $2^M$.
+An ideal vertical $(2,0)$ edge acts as $I+X_L$ on a rail pair. It produces
+$\ket{0_L}+\ket{1_L}$ at preparation, and its transpose sums both values
+at closure. The two free ends each supply $2^{r/2}$ under the orthonormal
+Hadamard basis change. For each of the $2n$ row and column constraints,
+summing its label contributes $m$ precisely when the selected entries sum
+to one. This establishes \eqref{eq:rectangle-scale}. All factors in
+$C_{n,h}$ are nonzero and independent of $A$. For a rectangle of width $w$
+in a square of side $N$ as in the proof, the added sites comprise $F=N-w$
+field sites and $U=N^2-rw-F$ unfielded sites. Neutral padding multiplies
+the scale by $2^U(1+h)^F$. If $C'$ denotes the resulting scale, changing
+one edge between two new unfielded sites to $z=2/C'-1$ replaces their local
+sum $4$ by $4/C'$. The square thus has scale one.
+
+\subsection*{The implementation at field fugacity two}
+The implementation checked numerically uses seven cancellation columns.
+For $D=\diag(1,2)$ their transfer is $QDQ=(448/9)D^{-1}$, where
+\[
+ Q=DR(3)DR(-3/4)DR(1/3)
+ =\begin{pmatrix}0&28/3\\8/3&0\end{pmatrix}.
+\]
+It uses the exact word $[2/3,1/4]D_o[1,-9]D_o[1,-1/2]D_o[1,-1/3]=H_0$,
+where $D_o=\left(\begin{smallmatrix}3&-1\\-1&3\end{smallmatrix}\right)/2$.
+The four horizontal edges contribute $L_H=-72/11$. Put
+$\eta_k=\exp(\pi i\,2^k/m)$ for $0\le k<\ell$. The multiplier
+$v_k$ for a label digit's $[1,\eta_k^{-2}]$ offset is
+$2/(1+\eta_k^{-2})$ for $k<\ell-1$ and $2i$ for $k=\ell-1$.
+Applying the edge rules to the ideal words gives the following counts.
+\begin{center}\small
+\begin{tabular}{@{}lrr@{}}\toprule
+Operation & Normalized edges & Product of $\lambda_j$\\\midrule
+Prepare or close one bit & 1 & $1/2$\\
+Logical $H_{0,L}$ & 3 & $1+i$\\
+Variable with both Hadamards & 7 & $2i$\\
+Adjacent signed swap & 8 & $8$\\
+Row-two $H_0$ & 4 & $L_H$\\
+Offset of digit $k$ & $1+\mathbf1_{k=\ell-1}$ & $v_k$\\
+Controlled phase at ports & 47 & $4096L_H^6\eta_k/(1+\eta_k)^3$\\\bottomrule
+\end{tabular}
+\end{center}
+For the last row the paired forward and inverse rotations about the five
+$X$ axes, four $ZZ$ axes and one $Z_2$ axis contribute $2^5$, $1$ and
+$8L_H^4$, respectively. The diagonal parity operation at the ports
+contributes $4L_H^2/(1+\eta_k^{-1})$ and the two single-bit phases
+contribute $4/(1+\eta_k)^2$. The six row-two Hadamards used in this
+controlled phase require a total of eighteen deliberate field-only columns.
+
+There are $P=2M\ell$ controlled phases. Index the entry bits first from
+$0$ to $M-1$ and the label bits consecutively thereafter. For entry bit
+$p$ and label bit $q$, moving their leading rails to the ports takes
+$2(p+q)-1$ outward swaps. Each entry occurs $2\ell$ times and each
+label bit occurs $n$ times. The total outward length is therefore
+$S=2M\ell(3M+2n\ell-3)$, followed in aggregate by $S$ return swaps. Thus
+\begin{align*}
+ t&=2B+7M+2n(\ell+1)+47P+16S,\qquad w=8(t+1)+18P,\\
+ C_{n,2}
+ &=2m^{2n}(4i)^M(448/9)^{t+1}8^{2S}
+   \prod_{k=0}^{\ell-1}v_k^{2n}
+     \left(\frac{4096L_H^6\eta_k}{(1+\eta_k)^3}\right)^{2M}.
+\end{align*}
+The leading $2$ is $2^r(1/2)^{2B}$ from the free ends, preparation and
+closure. At $n=2$ one gets $S=272$, $t=5168$, $r=25$, $w=41640$ and
+\begin{equation}\label{eq:two-scale}
+ C_{2,2}=\frac{2^{33137}7^{5169}}
+ {3^{10146}11^{96}(2+\sqrt2)^{12}} .
+\end{equation}
+The physical contraction of this rectangle recovers \eqref{eq:two-scale}
+as the coefficient of both $ad$ and $bc$. Further checks of the compiler's
+scale at $n=1,2,3$ agree with the closed product modulo $257$ and $65537$.
+\clearpage
+\begin{thebibliography}{99}\small
+\bibitem{Fisher} M. E. Fisher, \href{https://doi.org/10.1063/1.1704825}{On the dimer solution of planar Ising models}, J. Math. Phys. 7 (1966), 1776--1781.
+\bibitem{Boundary} J. Liu et al., \href{https://arxiv.org/abs/2608.24382}{Exact autoregressive sampling of planar Ising spin glasses via the Kac--Ward theory}, 2026.
+\bibitem{Strassen} V. Strassen, \href{https://doi.org/10.1515/crll.1973.264.184}{Vermeidung von Divisionen}, J. Reine Angew. Math. 264 (1973), 184--202.
+\bibitem{Valiant} L. G. Valiant, \href{https://doi.org/10.1145/800135.804419}{Completeness classes in algebra}, STOC (1979), 249--261.
+\bibitem{McCoyWu} B. M. McCoy and T. T. Wu, \href{https://doi.org/10.1103/PhysRev.162.436}{Theory of Toeplitz determinants and the spin correlations of the two-dimensional Ising model. IV}, Phys. Rev. 162 (1967), 436.
+\bibitem{Chang} S.-C. Chang and M. Suzuki, \href{https://doi.org/10.1016/j.physa.2004.04.131}{Magnetic responses in the presence of a partial magnetic field on the rectangular Ising lattice}, Physica A 341 (2004), 299--332.
+\bibitem{VdN} M. Van den Nest, W. D\"ur and H. J. Briegel, \href{https://doi.org/10.1103/PhysRevLett.100.110501}{Completeness of the classical 2D Ising model and universal quantum computation}, Phys. Rev. Lett. 100 (2008), 110501.
+\bibitem{KZ} V. Karimipour and M. H. Zarei, \href{https://doi.org/10.1103/PhysRevA.86.052303}{Algorithmic proof for the completeness of the two-dimensional Ising model}, Phys. Rev. A 86 (2012), 052303.
+\bibitem{Vlasov} A. Yu. Vlasov, \href{https://doi.org/10.1103/PhysRevA.63.054302}{Clifford algebras and universal sets of quantum gates}, Phys. Rev. A 63 (2001), 054302.
+\bibitem{JM} R. Jozsa and A. Miyake, \href{https://arxiv.org/abs/0804.4050}{Matchgates and classical simulation of quantum circuits}, Proc. R. Soc. A (2008).
+\bibitem{BG} D. J. Brod and E. F. Galv\~ao, \href{https://doi.org/10.1103/PhysRevA.84.022310}{Extending matchgates into universal quantum computation}, Phys. Rev. A 84 (2011), 022310.
+\bibitem{ValiantCount} L. G. Valiant, \href{https://doi.org/10.1016/0304-3975(79)90044-6}{The complexity of computing the permanent}, Theor. Comput. Sci. 8 (1979), 189--201.
+\bibitem{Minami} K. Minami, \href{https://doi.org/10.7566/JPSJ.95.114005}{The free energy of the square lattice Ising model with interactions alternating in horizontal and vertical directions}, 2026.
+\bibitem{MengPan} B. Meng and Y. Pan, \href{https://doi.org/10.4230/LIPIcs.ESA.2026.47}{Dichotomies for \#CSP on graphs that forbid a clique as a minor}, ESA (2026), Art. 47.
+\bibitem{OAI} OpenAI, \href{https://github.com/openai/math/tree/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Circuit-lower-bounds-for-Hamiltonian-cycle-and-the-permanent-November-24-2026}{Circuit lower bounds for Hamiltonian cycle and the permanent}, 24 November 2026.
+\bibitem{DLQ} G. De las Cuevas, W. D\"ur, M. Van den Nest and M. A. Martin-Delgado, \href{https://doi.org/10.1088/1367-2630/13/9/093021}{Quantum algorithms for classical lattice models}, New J. Phys. 13 (2011), 093021.
+\bibitem{JS} M. Jerrum and A. Sinclair, \href{https://doi.org/10.1137/0222066}{Polynomial-time approximation algorithms for the Ising model}, SIAM J. Comput. 22 (1993), 1087--1116.
+\bibitem{Barahona} F. Barahona, \href{https://doi.org/10.1088/0305-4470/15/10/028}{On the computational complexity of Ising spin glass models}, J. Phys. A 15 (1982), 3241--3253.
+\bibitem{Kotek} T. Kotek, \href{https://doi.org/10.1017/S0963548312000259}{Complexity of Ising polynomials}, Combin. Probab. Comput. (2012).
+\end{thebibliography}
+\end{document}
