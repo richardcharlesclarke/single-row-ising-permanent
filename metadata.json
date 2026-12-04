@@ -5,8 +5,8 @@
   "description": "An exact permanent projection on an open Ising square with one prescribed interior row of fixed field and one bond per matrix entry. At field fugacity 2 exact computation remains #P-hard for rational bonds in any fixed open ferromagnetic interval inside (0,1).",
   "datePublished": "2026-11-26",
   "inLanguage": "en",
-  "version": "2.0.0",
-  "url": "https://github.com/richardcharlesclarke/single-row-ising-permanent/releases/tag/v2.0.0",
+  "version": "4.0.0",
+  "url": "https://github.com/richardcharlesclarke/single-row-ising-permanent/releases/tag/v4.0.0",
   "license": "https://creativecommons.org/publicdomain/zero/1.0/",
   "keywords": [
     "Ising model",
@@ -32,20 +32,25 @@
     {
       "@type": "MediaObject",
       "encodingFormat": "application/pdf",
-      "contentUrl": "https://raw.githubusercontent.com/richardcharlesclarke/single-row-ising-permanent/v2.0.0/ising-second-row/ising-line.pdf"
+      "contentUrl": "https://raw.githubusercontent.com/richardcharlesclarke/single-row-ising-permanent/v4.0.0/ising-second-row/ising-line.pdf"
     },
     {
       "@type": "MediaObject",
       "encodingFormat": "application/x-tex",
-      "contentUrl": "https://raw.githubusercontent.com/richardcharlesclarke/single-row-ising-permanent/v2.0.0/ising-second-row/ising-line.tex"
+      "contentUrl": "https://raw.githubusercontent.com/richardcharlesclarke/single-row-ising-permanent/v4.0.0/ising-second-row/ising-line.tex"
     },
     {
       "@type": "MediaObject",
       "encodingFormat": "application/x-tex",
-      "contentUrl": "https://raw.githubusercontent.com/richardcharlesclarke/single-row-ising-permanent/v2.0.0/ising-second-row/normalisation.tex"
+      "contentUrl": "https://raw.githubusercontent.com/richardcharlesclarke/single-row-ising-permanent/v4.0.0/ising-second-row/normalisation.tex"
     }
   ],
   "hasPart": [
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "Pinned Lean project and reproduction instructions for Section 7",
+      "url": "https://github.com/richardcharlesclarke/single-row-ising-permanent/tree/v4.0.0/lean"
+    },
     {
       "@type": "CreativeWork",
       "name": "Verbatim human research prompts",
@@ -79,5 +84,5 @@
   },
   "sameAs": "https://www.alphaxiv.org/abs/2611.single-row-ising-permanent",
   "identifier": "alphaXiv:2611.single-row-ising-permanent",
-  "dateModified": "2026-11-27"
+  "dateModified": "2026-12-04"
 }

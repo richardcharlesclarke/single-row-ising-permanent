@@ -1,17 +1,24 @@
 \section{Absolute normalization of the Fourier construction}\label{app:normalisation}
+This appendix fixes the conventions by which the gates of Sections~\ref{sec:gates} and~\ref{sec:projection} are realized by bonds, and derives the constant $C_{n,h}$ of the rectangle before padding. The spin basis, the occupation basis, the ports (wires 2 and 3) and the rails are those of Sections~\ref{sec:easy} and~\ref{sec:gates}.
+
 Let $A=(x_{ij})$ have order $n\geq1$, let $M=n^2$ count its entries, and put
 $\ell=\lceil\log_2(n+1)\rceil$, $m=2^\ell$, $B=M+2n\ell$ and $r=2B+1$.
 For each fixed $h\notin\{0,1,-1\}$ we specify the scalar of the rectangle
 before padding. An \emph{ideal edge} may have any required pair of weights
 $(p,q)$ for agreement and disagreement. A \emph{normalized edge} has weights
-$(1,z)$. Expand the ideal gates into ideal edges indexed by $j$, and let $t$
+$(1,z)$, as every bond of \eqref{eq:model} does. Expand the ideal gates into
+ideal edges indexed by $j$, and let $t$
 count the normalized edges used to implement them by the rules below. Then
 \begin{equation}\label{eq:rectangle-scale}
  Z_{\rm rect}(A)=C_{n,h}\per(A),\qquad
  C_{n,h}=2^r\,m^{2n}\,2^M\,\kappa^{\,t+1}\prod_j\lambda_j .
 \end{equation}
-Here $\lambda_j$ is the physical factor multiplying the $j$th ideal edge,
-and $\kappa$ is the factor for cancelling the field of one column.
+Here $\lambda_j$ is the physical factor multiplying the $j$th ideal edge:
+the normalized edges that implement it equal $\lambda_j$ times the ideal edge.
+The constant $\kappa$ is the factor for cancelling the field of one column.
+The first three factors are the value of the circuit of
+Section~\ref{sec:projection} built from ideal edges, $2^r\,2^M\,m^{2n}\per(A)$.
+The last two convert ideal edges into bonds of the lattice.
 
 \paragraph{Cancelling the field.}
 Set $s=1+h$ and use $a$ and $T_\pm$ from Lemma~\ref{lem:field}.
@@ -21,16 +28,19 @@ on row two, give
  T_-^2 D T_+^2=s^6 T_-^{-1}D T_+^{-1}
  =\frac{s^6}{1-a^2}D^{-1}=\kappa D^{-1},\qquad \kappa=h(1+h)^4 .
 \]
-This identity includes $a=0$. Append the block to the initial field-only
+This identity includes $a=0$. We call these five columns a cancellation block. Append the block to the initial field-only
 column and to each column implementing a normalized edge. If such an edge
 has transfer $P$, the resulting block acts by $\kappa D^{-1}DP=\kappa P$,
-also for singular $P$. A deliberate application of $D$ inside a gate uses
-an additional idle column. The cancellation blocks therefore number $t+1$.
+also for singular $P$. The cancellation blocks therefore number $t+1$.
+A deliberate application of $D$ inside a gate, as in
+the Hadamard word below, uses an additional idle column that is not followed
+by a block.
 
 \paragraph{Edge factors.}
+The implementation of an ideal edge $(p,q)$ depends on whether $p$ vanishes.
 For $p\ne0$ either orientation uses one normalized edge with $z=q/p$ and
 factor $\lambda_j=1/p$. A horizontal edge with $p=0$ and $q\ne0$ calls for
-$qX$. Two normalized horizontal edges give $R(i)^2=2iX$, hence
+$qX$ in the spin basis. Two normalized horizontal edges give $R(i)^2=2iX$, hence
 $\lambda_j=2i/q$. For a vertical edge with $p=0$ and $q\ne0$, place a vertical
 equality projector ($z=0$) between two such flips on one endpoint. The five
 normalized edges give $-4$ times the disagreement projector, hence
@@ -41,20 +51,21 @@ constants.
 \paragraph{Exact gate conventions.}
 In the occupation basis, $[u,v]=\diag(u,v)$ is one ideal horizontal edge
 with $(p,q)=((u+v)/2,(u-v)/2)$. To fix the scalar of the row-two Hadamard,
-write $D_o=s_0 M_c$ in this basis, where $s_0=(1+h)/2$ and
+write $D_o=s_0 M_c$ for the field operator $D$ in this basis, where $s_0=(1+h)/2$ and
 $M_c=\left(\begin{smallmatrix}1&c\\c&1\end{smallmatrix}\right)$,
-$c=(1-h)/(1+h)$. Let $u$ solve the quadratic in Lemma~\ref{lem:field}
+$c=(1-h)/(1+h)$, as in the proof of Lemma~\ref{lem:field}. Let $u$ solve the quadratic in Lemma~\ref{lem:field}
 and set $G=M_c[1,u]M_c$. The root satisfies $u\ne0,-1$ and
 $G_{11}G_{22}=-G_{12}G_{21}\ne0$. With $L=[1/G_{11},1/G_{21}]$ and
 $V=[1,G_{11}/G_{12}]$ the exact word is
 \[
- (L/s_0^2)\,D_o[1,u]D_o V=H_0,\qquad
+ (L/s_0^2)\,D_o[1,u]D_oV=H_0,\qquad
  H_0=\begin{pmatrix}1&1\\1&-1\end{pmatrix}.
 \]
 Consequently $H_0[p/2,q/2]H_0$ in occupation coordinates realizes a
-spin-diagonal pair $(p,q)$ on row two, including pairs with one zero entry.
+spin-diagonal pair $(p,q)$ on row two, that is $\diag(p,q)$ in the spin basis,
+including pairs with one zero entry.
 In the ten-step conjugation choose $I+iP$ and $(I-iP)/2$ for the forward
-and inverse factors. This implements the prescribed diagonal multiplier
+and inverse factors, whose product is exactly $I$. This implements the prescribed diagonal multiplier
 exactly on the two ports and restores the spectator. Route using the signed
 swap with amplitudes $1,1,1,-1$ on its four basis transitions. The reverse
 route cancels the signs, while both routes contribute their edge factors.
@@ -66,9 +77,9 @@ between two copies gives $2\diag(1,x)$, which accounts for $2^M$.
 An ideal vertical $(2,0)$ edge acts as $I+X_L$ on a rail pair. It produces
 $\ket{0_L}+\ket{1_L}$ at preparation, and its transpose sums both values
 at closure. The two free ends each supply $2^{r/2}$ under the orthonormal
-Hadamard basis change. For each of the $2n$ row and column constraints,
+Hadamard basis change, which accounts for $2^r$. For each of the $2n$ row and column constraints,
 summing its label contributes $m$ precisely when the selected entries sum
-to one. This establishes \eqref{eq:rectangle-scale}. All factors in
+to one, which accounts for $m^{2n}$. This establishes \eqref{eq:rectangle-scale}. All factors in
 $C_{n,h}$ are nonzero and independent of $A$. For a rectangle of width $w$
 in a square of side $N$ as in the proof, the added sites comprise $F=N-w$
 field sites and $U=N^2-rw-F$ unfielded sites. Neutral padding multiplies
@@ -77,18 +88,26 @@ one edge between two new unfielded sites to $z=2/C'-1$ replaces their local
 sum $4$ by $4/C'$. The square thus has scale one.
 
 \subsection*{The implementation at field fugacity two}
-The implementation checked numerically uses seven cancellation columns.
+At $h=2$ the words of Lemma~\ref{lem:field} involve the irrational constants
+$a$, with $a^2=-7/2$, and $u$, a root of $9u^2+50u+9=0$. The implementation
+checked numerically uses rational words instead, and Section~\ref{sec:evaluation}
+relies on their rationality. It uses seven cancellation columns.
 For $D=\diag(1,2)$ their transfer is $QDQ=(448/9)D^{-1}$, where
 \[
  Q=DR(3)DR(-3/4)DR(1/3)
  =\begin{pmatrix}0&28/3\\8/3&0\end{pmatrix}.
 \]
+So $\kappa=448/9$ replaces $h(1+h)^4$ in \eqref{eq:rectangle-scale}, and $C_{n,2}$ below is the constant of this implementation.
 It uses the exact word $[2/3,1/4]D_o[1,-9]D_o[1,-1/2]D_o[1,-1/3]=H_0$,
 where $D_o=\left(\begin{smallmatrix}3&-1\\-1&3\end{smallmatrix}\right)/2$.
 The four horizontal edges contribute $L_H=-72/11$. Put
-$\eta_k=\exp(\pi i\,2^k/m)$ for $0\le k<\ell$. The multiplier
+$\eta_k=\exp(\pi i\,2^k/m)$ for $0\le k<\ell$, so that, with $\zeta=e^{2\pi i/m}$, $\eta_k^2=\zeta^{2^k}$
+is the weight of the controlled phase for the digit at place $k$.
+The one-bit phase $\zeta^{-2^k}$ on that digit is the offset $[1,\eta_k^{-2}]$.
+The multiplier
 $v_k$ for a label digit's $[1,\eta_k^{-2}]$ offset is
-$2/(1+\eta_k^{-2})$ for $k<\ell-1$ and $2i$ for $k=\ell-1$.
+$2/(1+\eta_k^{-2})$ for $k<\ell-1$ and $2i$ for $k=\ell-1$, where
+$\eta_k^{-2}=-1$ and the edge rule for $p=0$ applies.
 Applying the edge rules to the ideal words gives the following counts.
 \begin{center}\small
 \begin{tabular}{@{}lrr@{}}\toprule
@@ -103,14 +122,17 @@ Controlled phase at ports & 47 & $4096L_H^6\eta_k/(1+\eta_k)^3$\\\bottomrule
 \end{tabular}
 \end{center}
 For the last row the paired forward and inverse rotations about the five
-$X$ axes, four $ZZ$ axes and one $Z_2$ axis contribute $2^5$, $1$ and
+$X$ axes, four $ZZ$ axes and one $Z_2$ axis of the ten-step table contribute $2^5$, $1$ and
 $8L_H^4$, respectively. The diagonal parity operation at the ports
 contributes $4L_H^2/(1+\eta_k^{-1})$ and the two single-bit phases
-contribute $4/(1+\eta_k)^2$. The six row-two Hadamards used in this
+contribute $4/(1+\eta_k)^2$. The 47 edges are 10 and 8 for the $X$ and $ZZ$ rotations, 18 for the two
+$Z_2$ rotations, 9 for the parity operation and 2 for the single-bit phases.
+The six row-two Hadamards used in this
 controlled phase require a total of eighteen deliberate field-only columns.
 
 There are $P=2M\ell$ controlled phases. Index the entry bits first from
-$0$ to $M-1$ and the label bits consecutively thereafter. For entry bit
+$0$ to $M-1$ and the label bits consecutively thereafter, so that bit $p$
+occupies wires $2p+2$ and $2p+3$. For entry bit
 $p$ and label bit $q$, moving their leading rails to the ports takes
 $2(p+q)-1$ outward swaps. Each entry occurs $2\ell$ times and each
 label bit occurs $n$ times. The total outward length is therefore
@@ -122,6 +144,11 @@ $S=2M\ell(3M+2n\ell-3)$, followed in aggregate by $S$ return swaps. Thus
    \prod_{k=0}^{\ell-1}v_k^{2n}
      \left(\frac{4096L_H^6\eta_k}{(1+\eta_k)^3}\right)^{2M}.
 \end{align*}
+The terms of $t$ count, in order, the edges for preparation and closure,
+the variable gates, the offsets, the controlled phases and the $2S$ signed
+swaps. The width $w$ allows eight columns for the initial column and for each
+normalized edge, namely one column and its seven cancellation columns, and
+eighteen field-only columns for each controlled phase.
 The leading $2$ is $2^r(1/2)^{2B}$ from the free ends, preparation and
 closure. At $n=2$ one gets $S=272$, $t=5168$, $r=25$, $w=41640$ and
 \begin{equation}\label{eq:two-scale}

@@ -2,10 +2,10 @@ cff-version: 1.2.0
 type: software
 title: "A boundary-to-interior transition for the Ising partition polynomial — verification software"
 message: "This citation describes the verification software. Cite the paper by title and version. Dr Richard Clarke is the correspondence contact."
-version: "2.0.0"
-date-released: 2026-11-27
+version: "4.0.0"
+date-released: 2026-12-04
 repository-code: "https://github.com/richardcharlesclarke/single-row-ising-permanent"
-url: "https://github.com/richardcharlesclarke/single-row-ising-permanent/releases/tag/v2.0.0"
+url: "https://github.com/richardcharlesclarke/single-row-ising-permanent/releases/tag/v4.0.0"
 license: CC0-1.0
 authors:
   - name: "OpenAI Codex"
