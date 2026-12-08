@@ -1,7 +1,10 @@
-# Manuscript version 4.0.0
+# Manuscript version 4.0.1
 
-Section 7 gives a Lean-checked construction at every positive matrix order for every allowed complex field. It tracks the absolute coefficient of the rectangle and verifies that the padded square has free spin sum exactly equal to the permanent. The field gadget now specifies the two-bond case at h = i. The revision also includes the corollary on exact evaluation of the derivative at h = 2.
+Version 4.0.1 corrects and clarifies wording after an independent review of the version 4 additions. No theorem statement or hypothesis changes.
 
-The [Lean source and instructions](../lean/README.md) identify the theorems and their scope. The general-field rectangle formalization uses the column replacement described in Section 7. The original appendix's complete field-dependent word and its overall scale are supported by the manuscript argument.
+- The field gadget now states the ratio −1 case exactly: it occurs when h = ±i with root u = −h, and the other root gives ratio 1. Section 7 notes that h = −2 uses the same two-bond step.
+- The derivative corollary explains its rounding step, rounds each query before interpolating, uses Π for the denominator product, and notes that the derivative is unnormalized, so nothing follows for the row magnetization. Its attribution now describes the product-rule step and marks the cited proof as an open pull request.
+- The comparison with Chang and Suzuki explains why their exact central-row super-exchange model reduces to fields on the two end sites of the row, which the boundary argument covers, and states what was read.
+- The Lean description now separates what is formalized (the free square spin sum equals the permanent) from what is not (VNP and #P arguments, and the projection property, which is checked by inspecting the definitions). It also states the trusted base of the source comparison and the h = 2 scope of several checks.
 
-The [previous preprint](https://www.alphaxiv.org/abs/2611.single-row-ising-permanentv3) and the [version 2 release notes](https://github.com/richardcharlesclarke/single-row-ising-permanent/blob/v2.0.0/ising-second-row/RELEASE-NOTE.md) remain available. Build the paper from this directory with `tectonic ising-line.tex`.
+The Lean proof files are unchanged from version 4.0.0. Version 4.0.0 remains available at its [release](https://github.com/richardcharlesclarke/single-row-ising-permanent/releases/tag/v4.0.0). Build the paper from this directory with `tectonic ising-line.tex`.
