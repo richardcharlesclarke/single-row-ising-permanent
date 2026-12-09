@@ -7,7 +7,7 @@ The main result in Section 7 is a statement about the actual sum over spins on a
 Install Git and [elan, the Lean toolchain manager](https://lean-lang.org/install/). In a terminal, run the following commands. The first run needs network access to download Lean and its libraries.
 
 ```sh
-git clone --branch v4.0.1 --depth 1 https://github.com/richardcharlesclarke/single-row-ising-permanent.git
+git clone --branch v4.0.2 --depth 1 https://github.com/richardcharlesclarke/single-row-ising-permanent.git
 cd single-row-ising-permanent/lean
 lake exe cache get $(awk '/^import Mathlib\./ {print $2}' Frontier/*.lean | sort -u)
 lake build

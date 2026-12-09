@@ -33,7 +33,7 @@
 OpenAI Codex\\[2pt]
 Research direction and correspondence: Dr Richard Clarke\\
 \href{mailto:richardcharlesclarke@gmail.com}{richardcharlesclarke@gmail.com}\\[3pt]
-Preprint, version 4.0.1 $\cdot$ 8 December 2026
+Preprint, version 4.0.2 $\cdot$ 9 December 2026
 \end{center}
 \begin{abstract}\noindent
 Consider the Ising model on an open $N\times N$ square lattice with a separate coupling on each edge and a uniform magnetic field on the sites of a single row. Its partition function is a polynomial in the edge weights. When the field lies on a boundary row, this family of polynomials has polynomial-size arithmetic circuits. When the field lies on any interior row, already the second, the family is $\VNP$-complete over $\C$ for every fixed complex field fugacity $h\notin\{0,1,-1\}$. At each of those three exceptional fugacities it has polynomial-size circuits whatever the row. The hardness proof is a projection of the permanent in which each matrix entry is the disagreement weight of one edge, every other edge weight is a complex constant, and every spin is summed freely. Separately, at $h=2$ with the field on the second row, exact numerical evaluation is $\#\mathsf P$-hard with all bond weights rational and in any fixed nonempty open subinterval of $(0,1)$, and so is exact evaluation of the derivative in $h$ at $h=2$. A Lean formalization verifies that the free square spin sum equals the permanent at every positive matrix order and every $h\notin\{0,1,-1\}$, by extending the $h=2$ rectangle; the $\VNP$ and $\#\mathsf P$ arguments are not formalized. At $h=2$ a direct contraction of the two-by-two rectangle recovers both permanent monomials with their predicted common coefficient.
@@ -346,7 +346,7 @@ Write the four inputs in row order as $a,b,c,d$. On the sixteen Boolean matrices
 \paragraph{Two further checks of different scope.}
 The closed normalization formula for $C_{n,2}$ matches the general compiler's accumulated scale at orders $1,2,3$, reduced modulo both 257 and 65537. Earlier short encodings of the two-by-two permanent gave $5\times802$ and $9\times1086$ rectangles. An evaluator written before its author read the compiler code independently recovered $2^{631}7^{98}(ad+bc)/(3^{184}11^6)$ on the former. Its smaller coefficient belongs to that different construction.
 
-\paragraph{End-to-end check of the ferromagnetic counting reduction.}
+\paragraph{Order-two checks of the ferromagnetic counting reduction.}
 For each of the sixteen binary $2\times2$ matrices, we tested the exclusion and parity construction of Section~\ref{sec:evaluation} at $h=2$, in two computations of different scope.
 
 The first runs the interpolation in full, with every query strictly ferromagnetic, on a small lattice that realizes the same constraints. Using the four-cycle of row and column pairs specific to order two, we placed the four matrix-entry bits and all eight constraint bits on an $8\times8$ square. This layout is special to order two and is not the output of the compiler; its scale depends on the number of ones in the input. At each of 449 interpolation nodes, we computed its partition function exactly with all 112 bond weights rational and strictly between $0.49$ and $0.51$. From these 7,184 positive partition values, interpolation and division by the predicted input-dependent scale recovered $ad+bc$ in every case. Nine matrices gave permanent zero, six gave one, and the all-ones matrix gave two.

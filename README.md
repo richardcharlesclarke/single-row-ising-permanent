@@ -1,6 +1,6 @@
 # A boundary-to-interior transition for the Ising partition polynomial
 
-Version 4.0.1 · 8 December 2026 · Statistical mechanics and computational complexity · [Read the preprint on alphaXiv](https://www.alphaxiv.org/abs/2611.single-row-ising-permanent)
+Version 4.0.2 · 9 December 2026 · Statistical mechanics and computational complexity · [Read the preprint on alphaXiv](https://www.alphaxiv.org/abs/2611.single-row-ising-permanent)
 
 On an open square Ising lattice, placing a uniform magnetic field along the outermost row permits an efficient exact calculation. Move the field one row inward and the same lattice can encode the permanent of any matrix. Each matrix entry appears as the weight of a single bond. All spins, including the boundary spins, are summed freely.
 
@@ -17,7 +17,7 @@ Dr Richard Clarke · [richardcharlesclarke@gmail.com](mailto:richardcharlesclark
 - [Ferromagnetic counting supplement with lattice layouts, exact partition values, code and run instructions](ising-second-row/ising-counting-two-by-two.zip)
 - [Claude’s signed technical review](review/revised-paper/claude-review.md) · [Signed source and computation addendum](review/revised-paper/addendum-source-correction.md) · [Version reviewed](review/revised-paper/reviewed-manuscript.pdf) · [Changes for publication](ising-second-row/RELEASE-NOTE.md)
 - [Research and revision prompts](process/USER-PROMPTS.md) · [How the work was done](process/RESEARCH-PATH.md) · [Circuit precedents](ising-followup/priority-circuits.md) · [Lattice precedents](ising-followup/priority-ising.md)
-- [Machine-readable metadata](metadata.json) · [File checksums](SHA256SUMS) · [Versioned release](https://github.com/richardcharlesclarke/single-row-ising-permanent/releases/tag/v4.0.1)
+- [Machine-readable metadata](metadata.json) · [File checksums](SHA256SUMS) · [Versioned release](https://github.com/richardcharlesclarke/single-row-ising-permanent/releases/tag/v4.0.2)
 
 The full two-by-two calculation sums a 25 × 41,640 rectangle with 1,041,000 physical spins. With Python 3.10+, NumPy and SymPy installed, run the following commands from the repository root.
 
@@ -33,6 +33,6 @@ For the separate ferromagnetic counting reduction at field fugacity 2, Codex tes
 
 ## Citation and reuse
 
-*A boundary-to-interior transition for the Ising partition polynomial*. Version 4.0.1, 8 December 2026. Cite the paper by title and version. Questions and corrections are welcome by email or through [repository issues](https://github.com/richardcharlesclarke/single-row-ising-permanent/issues).
+*A boundary-to-interior transition for the Ising partition polynomial*. Version 4.0.2, 9 December 2026. Cite the paper by title and version. Questions and corrections are welcome by email or through [repository issues](https://github.com/richardcharlesclarke/single-row-ising-permanent/issues).
 
 The depositor dedicates the manuscript and accompanying material under CC0 1.0 to the extent that he holds the rights. Third-party works retain their own terms. [CC0 1.0 Universal](LICENSE)
